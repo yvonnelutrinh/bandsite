@@ -1,0 +1,152 @@
+@use './partials/global';
+@use './partials/variables';
+@use './partials/mixins';
+@use './partials/typography';
+
+.header {
+    background-color: variables.$primary-dark;
+    text-align: center;
+    // height: 5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-top: 16px;
+
+    &__logo {
+        max-width: 7.5rem;
+        max-height: 1.25rem;
+    }
+}
+
+.navbar {
+    width: 100%;
+
+    &__wrapper {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    }
+
+    &__column {
+        width: 50%;
+        padding: 16px 0;
+    }
+
+    &__column:hover {
+        border-bottom: variables.$primary-white solid 4px;
+    }
+
+    &__link {
+    color: variables.$secondary-grey;
+    }
+
+    &__link--active{
+        color: variables.$primary-white;
+        font-weight: 700;
+        border-bottom: variables.$primary-white solid 4px;
+    }
+}
+
+.main{
+    padding: 0 16px;
+}
+
+.about {
+    &__quote {
+    padding: 1rem 0 1rem 0;
+    @include mixins.font-style(h3-font-sizes, h3-line-heights, demi);
+  
+    @include mixins.tablet {
+        @include mixins.font-style(h3-font-sizes-tablet, h3-line-heights-tablet, medium);
+    }
+
+        &--source {
+            padding: 0;
+        }
+    }
+
+    &__bio {
+    padding-bottom: 1rem;
+    }
+}
+
+.hero {
+    width: 100%;
+    height: 100%;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+
+    &__wrapper {
+    align-content: center;
+    color: variables.$primary-white;
+    position: relative;
+    height: 10.5rem;
+    background-image: url(../assets/images/hero-bio.jpg), linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5));
+    background-blend-mode: overlay;
+    // WIP - HACKY METHOD OF DOING OVERLAY? QA TEST
+    // WIP JUST TO SEE,REFER TO FEEDBACK ON COFFEE SHOP/RESEARCH SETTING SECTION HEIGHT
+   }
+
+   &__title {
+    padding: 0 16px;
+   }
+}  
+
+.about__img {
+    width: 100%;
+}
+
+.photos {
+    background-color: variables.$secondary-light;
+    padding: 0 1rem 1rem 1rem;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+    @include mixins.tablet {}
+    @include mixins.desktop {}
+
+    &__img{
+        width: 100%
+    }
+}
+
+.footer {
+    background-color: variables.$primary-dark;
+    color: variables.$primary-white;
+    padding: 0 1rem 2rem 1rem;
+
+    &__contact {
+        padding: 1rem 0;
+    }
+    &__logo {
+        max-width: 7.5rem;
+        max-height: 1.25rem;
+        margin-top: 2rem;
+        margin-bottom: 1rem;
+    }
+
+    &__location {
+        padding-bottom: 1rem;
+    }
+}
+
+.socials{
+
+    &__wrapper {
+    display: flex;
+    list-style-type: none;
+    max-height: 1.5rem;
+    }
+
+    &__icons {
+        width: 1.5rem;
+        margin-right: 1.5rem;
+    }
+}
