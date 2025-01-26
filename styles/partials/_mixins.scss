@@ -1,0 +1,24 @@
+@use "./variables";
+
+@mixin tablet {
+  @media (min-width: 768px) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: 1280px) {
+    @content;
+  }
+}
+
+// $font-size-key must be a valid key within $font-sizes map
+// $line-height-key must be a valid key within $line-height map
+// $font-weight-key must be a valid key within $font-weight map
+
+@mixin font-style($font-size-key, $line-height-key, $font-weight-key) {
+  font-family: "Nunito Sans", sans-serif;
+  font-size: map-get(variables.$font-sizes, $font-size-key);
+  line-height: map-get(variables.$line-heights, $line-height-key);
+  font-weight: map-get(variables.$font-weights, $font-weight-key);
+}
