@@ -18,7 +18,12 @@ h1 {
   }
   
 h2 {
-    padding: 24px 0 16px 0;
+    padding: 1.5rem 0 1rem 0;
+
+    @include mixins.tablet {
+        padding: 3rem 0 2rem 0;
+    }
+
     @include mixins.font-style(h2-font-sizes, h2-line-heights, bold);
   
     @include mixins.tablet {
@@ -27,11 +32,16 @@ h2 {
 }
   
 h3 {
-    padding: 24px 0 16px 0;
+    padding: 1.5rem 0 1rem 0;
+
     @include mixins.font-style(h3-font-sizes, h3-line-heights, medium);
   
     @include mixins.tablet {
         @include mixins.font-style(h3-font-sizes-tablet, h3-line-heights-tablet, medium);
+    }
+
+    @include mixins.tablet {
+        padding: 3rem 0 1.5rem 0;
     }
 }
   

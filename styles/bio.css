@@ -36,11 +36,16 @@ h1 {
 }
 
 h2 {
-  padding: 24px 0 16px 0;
+  padding: 1.5rem 0 1rem 0;
   font-family: "Nunito Sans", sans-serif;
   font-size: 1.5rem;
   line-height: 2rem;
   font-weight: 700;
+}
+@media (min-width: 768px) {
+  h2 {
+    padding: 3rem 0 2rem 0;
+  }
 }
 @media (min-width: 768px) {
   h2 {
@@ -52,7 +57,7 @@ h2 {
 }
 
 h3 {
-  padding: 24px 0 16px 0;
+  padding: 1.5rem 0 1rem 0;
   font-family: "Nunito Sans", sans-serif;
   font-size: 0.875rem;
   line-height: 1.375rem;
@@ -64,6 +69,11 @@ h3 {
     font-size: 1.5rem;
     line-height: 2rem;
     font-weight: 500;
+  }
+}
+@media (min-width: 768px) {
+  h3 {
+    padding: 3rem 0 1.5rem 0;
   }
 }
 
@@ -91,7 +101,7 @@ footer {
 @media (min-width: 768px) {
   footer {
     font-family: "Nunito Sans", sans-serif;
-    font-size: 1.25rem;
+    font-size: 0.875rem;
     line-height: 1.375rem;
     font-weight: 400;
   }
@@ -118,7 +128,22 @@ button, .label {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding-top: 16px;
+  padding-top: 1rem;
+}
+@media (min-width: 768px) {
+  .header {
+    flex-direction: row;
+    padding-top: 0;
+  }
+}
+.header__wrapper {
+  align-content: center;
+}
+@media (min-width: 768px) {
+  .header__wrapper {
+    margin-right: 5rem;
+    margin-left: 2.5rem;
+  }
 }
 .header__logo {
   max-width: 7.5rem;
@@ -133,9 +158,21 @@ button, .label {
   justify-content: space-around;
   list-style-type: none;
 }
+@media (min-width: 768px) {
+  .navbar__wrapper {
+    width: auto;
+    justify-content: left;
+  }
+}
 .navbar__column {
   width: 50%;
-  padding: 16px 0;
+  padding: 1rem 0;
+}
+@media (min-width: 768px) {
+  .navbar__column {
+    width: auto;
+    margin-right: 5rem;
+  }
 }
 .navbar__column:hover {
   border-bottom: #ffffff solid 4px;
@@ -148,41 +185,15 @@ button, .label {
   font-weight: 700;
   border-bottom: #ffffff solid 4px;
 }
-
-.main {
-  padding: 0 16px;
-}
-
-.about__quote {
-  padding: 1rem 0 1rem 0;
-  font-family: "Nunito Sans", sans-serif;
-  font-size: 0.875rem;
-  line-height: 1.375rem;
-}
 @media (min-width: 768px) {
-  .about__quote {
-    font-family: "Nunito Sans", sans-serif;
-    font-size: 1.5rem;
-    line-height: 2rem;
-    font-weight: 500;
+  .navbar__link--active {
+    width: auto;
   }
-}
-.about__quote--source {
-  padding: 0;
-}
-.about__bio {
-  padding-bottom: 1rem;
 }
 
 .hero {
   width: 100%;
   height: 100%;
-  top: 0;
-  bottom: 0;
-  right: 0;
-  left: 0;
-  background-color: rgba(0, 0, 0, 0.5);
-  z-index: 0;
 }
 .hero__wrapper {
   align-content: center;
@@ -194,17 +205,94 @@ button, .label {
   background-size: cover;
   background-position-y: 40%;
 }
+@media (min-width: 768px) {
+  .hero__wrapper {
+    width: auto;
+    height: 27rem;
+    background-position-y: 82%;
+  }
+}
 .hero__title {
-  padding: 0 16px;
+  padding: 0 1rem;
+}
+@media (min-width: 768px) {
+  .hero__title {
+    padding: 0 2.25rem;
+  }
 }
 
+.main {
+  padding: 0 1rem;
+}
+@media (min-width: 768px) {
+  .main {
+    padding: 0 2.25rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .about {
+    padding: 0 3.5rem;
+  }
+}
 .about__img {
   width: 100%;
+}
+@media (min-width: 768px) {
+  .about__img {
+    height: 20rem;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+}
+.about__quote {
+  padding: 1rem 0 1rem 0;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.375rem;
+  font-weight: 500;
+}
+@media (min-width: 768px) {
+  .about__quote {
+    font-size: 1.375rem;
+    line-height: 2rem;
+    font-weight: 500;
+  }
+}
+.about__quote--source {
+  padding: 0;
+}
+@media (min-width: 768px) {
+  .about__quote--source {
+    font-size: 0.875rem;
+    line-height: 1.375rem;
+    font-weight: 500;
+  }
+}
+
+@media (min-width: 768px) {
+  .bio {
+    display: flex;
+    gap: 2.25rem;
+  }
+}
+.bio__copy {
+  padding-bottom: 1rem;
+}
+@media (min-width: 768px) {
+  .bio__copy {
+    padding-bottom: 2rem;
+  }
 }
 
 .photos {
   background-color: #fafafa;
   padding: 0 1rem 1rem 1rem;
+}
+@media (min-width: 768px) {
+  .photos {
+    padding: 0 2.25rem 0 2.25rem;
+  }
 }
 
 .gallery {
@@ -212,8 +300,22 @@ button, .label {
   flex-direction: column;
   row-gap: 1rem;
 }
+@media (min-width: 768px) {
+  .gallery {
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 1.5rem;
+    padding-bottom: 2rem;
+  }
+}
 .gallery__img {
   width: 100%;
+}
+@media (min-width: 768px) {
+  .gallery__img {
+    width: 31%;
+  }
 }
 
 .footer {
@@ -221,8 +323,30 @@ button, .label {
   color: #ffffff;
   padding: 0 1rem 2rem 1rem;
 }
-.footer__contact {
-  padding: 1rem 0;
+@media (min-width: 768px) {
+  .footer {
+    padding: 2.5rem 2.25rem 2.5rem 2.25rem;
+  }
+}
+@media (min-width: 768px) {
+  .footer__top {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 1.5rem;
+    align-items: center;
+  }
+}
+.footer__wrapper {
+  width: 31%;
+}
+@media (min-width: 768px) {
+  .footer__title {
+    width: -moz-max-content;
+    width: max-content;
+    padding: 0;
+  }
 }
 .footer__logo {
   max-width: 7.5rem;
@@ -230,7 +354,48 @@ button, .label {
   margin-top: 2rem;
   margin-bottom: 1rem;
 }
-.footer__location {
+.footer__logo--top {
+  display: none;
+}
+@media (min-width: 768px) {
+  .footer__logo--top {
+    display: block;
+    justify-self: end;
+  }
+}
+@media (min-width: 768px) {
+  .footer__logo--bottom {
+    display: none;
+  }
+}
+
+.contact {
+  padding-bottom: 1rem;
+}
+@media (min-width: 768px) {
+  .contact {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 1.5rem;
+    padding-bottom: 2.5rem;
+  }
+}
+@media (min-width: 768px) {
+  .contact__wrapper {
+    width: 31%;
+  }
+}
+.contact__title {
+  font-size: 0.875rem;
+}
+@media (min-width: 768px) {
+  .contact__title {
+    padding: 1rem 0 1rem 0;
+    font-weight: 700;
+  }
+}
+.contact__location {
   padding-bottom: 1rem;
 }
 
