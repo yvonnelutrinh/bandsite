@@ -1,46 +1,49 @@
 $colors: (
-    primary-dark: #323232, //primary text color for dark on light bg. dark bg color.
-    primary-grey: #afafaf, //secondary text color. inactive cta text color.
-    primary-white: #ffffff, //primary text color for light on dark bg. light primary color. active cta text color.
-    secondary-dark: #000000, //cta hover state.
-    secondary-grey: #e1e1e1, //divider line. form field outline.
-    secondary-light: #fafafa //alternative light bg color.
+  primary-dark: #323232,
+  //primary text color for dark on light bg. dark bg color.
+  primary-grey: #afafaf,
+  //secondary text color. inactive cta text color.
+  primary-white: #ffffff,
+  //primary text color for light on dark bg. light primary color. active cta text color.
+  secondary-dark: #000000,
+  //cta hover state.
+  secondary-grey: #e1e1e1,
+  //divider line. form field outline.
+  secondary-light: #fafafa //alternative light bg color.,
 );
 
 $font-sizes: (
-    labels-buttons-font-sizes: 0.625rem,
-    labels-buttons-font-sizes-tablet: 0.75rem,
-    footer-font-sizes: 0.8125rem,
-    footer-font-sizes-tablet: .875rem,
-    body-font-sizes: 0.8125rem,
-    body-font-sizes-tablet: 0.875rem,
-    h3-font-sizes: 0.875rem,
-    h3-font-sizes-tablet: 1.5rem,
-    h2-font-sizes: 1.5rem,
-    h2-font-sizes-tablet: 2.25rem,
-    h1-font-sizes: 1.5rem,
-    h1-font-sizes-tablet: 3.75rem
+  labels-buttons-font-sizes: 0.625rem,
+  labels-buttons-font-sizes-tablet: 0.75rem,
+  footer-font-sizes: 0.8125rem,
+  footer-font-sizes-tablet: 0.875rem,
+  body-font-sizes: 0.8125rem,
+  body-font-sizes-tablet: 0.875rem,
+  h3-font-sizes: 0.875rem,
+  h3-font-sizes-tablet: 1.5rem,
+  h2-font-sizes: 1.5rem,
+  h2-font-sizes-tablet: 2.25rem,
+  h1-font-sizes: 1.5rem,
+  h1-font-sizes-tablet: 3.75rem,
 );
 
 $line-heights: (
-    labels-buttons-line-heights: 1.25rem,
-    labels-buttons-line-heights-tablet: 1.25rem,
-    footer-line-heights: 1.125rem,
-    footer-line-heights-tablet: 1.375rem,
-    body-line-heights: 1.125rem,
-    body-line-heights-tablet: 1.375rem,
-    h3-line-heights: 1.375rem,
-    h3-line-heights-tablet: 2rem,
-    h2-line-heights: 2rem,
-    h2-line-heights-tablet: 2.75rem,
-    h1-line-heights: 2rem,
-    h1-line-heights-tablet: 4.25rem
+  labels-buttons-line-heights: 1.25rem,
+  labels-buttons-line-heights-tablet: 1.25rem,
+  footer-line-heights: 1.125rem,
+  footer-line-heights-tablet: 1.375rem,
+  body-line-heights: 1.125rem,
+  body-line-heights-tablet: 1.375rem,
+  h3-line-heights: 1.375rem,
+  h3-line-heights-tablet: 2rem,
+  h2-line-heights: 2rem,
+  h2-line-heights-tablet: 2.75rem,
+  h1-line-heights: 2rem,
+  h1-line-heights-tablet: 4.25rem,
 );
 
 $font-weights: (
-    normal: 400,
-    medium: 500,
-    bold: 700
+  normal: 400,
+  medium: 500,
+  bold: 700,
 );
-
-

@@ -1,348 +1,343 @@
-@use './partials/global';
-@use './partials/variables';
-@use './partials/mixins';
-@use './partials/typography';
+@use "./partials/global";
+@use "./partials/variables";
+@use "./partials/mixins";
+@use "./partials/typography";
 
 .header {
-    background-color: map-get(variables.$colors, primary-dark);
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    padding-top: 1rem;
+  background-color: map-get(variables.$colors, primary-dark);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 1rem;
+
+  @include mixins.tablet {
+    flex-direction: row;
+    padding-top: 0;
+  }
+
+  @include mixins.desktop {
+    padding-left: 7rem;
+  }
+
+  &__wrapper {
+    align-content: center;
 
     @include mixins.tablet {
-        flex-direction: row;
-        padding-top: 0;  
+      margin-right: 5rem;
+      margin-left: 2.5rem;
     }
 
     @include mixins.desktop {
-        padding-left: 7rem;  
+      margin-right: 5rem;
+      margin-left: 0;
     }
+  }
 
-    &__wrapper {
-        align-content: center;
-
-        @include mixins.tablet {
-            margin-right: 5rem;
-            margin-left: 2.5rem;
-        }
-
-        @include mixins.desktop {
-            margin-right: 5rem;
-            margin-left: 0;
-        }
-    }
-
-    &__logo {
-        max-width: 7.5rem;
-        max-height: 1.25rem;
-    }
+  &__logo {
+    max-width: 7.5rem;
+    max-height: 1.25rem;
+  }
 }
 
 .navbar {
-    width: 100%;
+  width: 100%;
+
+  @include mixins.tablet {
+    line-height: 1.5rem;
+  }
+
+  @include mixins.desktop {
+    line-height: 3.25rem;
+  }
+
+  &__wrapper {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
 
     @include mixins.tablet {
-        line-height: 1.5rem;
+      width: auto;
+      justify-content: left;
     }
+  }
 
-    @include mixins.desktop {
-        line-height: 3.25rem;
+  &__column {
+    width: 50%;
+    padding: 1rem 0;
+
+    @include mixins.tablet {
+      width: auto;
+      margin-right: 2.5rem;
     }
+  }
 
-    &__wrapper {
-        display: flex;
-        justify-content: space-around;
-        list-style-type: none;
+  &__column:hover {
+    border-bottom: map-get(variables.$colors, primary-white) solid 4px;
+  }
 
-        @include mixins.tablet {
-            width: auto;
-            justify-content: left;
-        }
-    }
-
-    &__column {
-        width: 50%;
-        padding: 1rem 0;
-
-        @include mixins.tablet {
-            width: auto;
-            margin-right: 2.5rem;
-        }
-    }
-
-    &__column:hover {
-        border-bottom: map-get(variables.$colors, primary-white) solid 4px;
-    }
-
-    &__link {
+  &__link {
     color: map-get(variables.$colors, secondary-grey);
-    }
+  }
 
-    &__link--active{
-        color: map-get(variables.$colors, primary-white);
-        font-weight: 700;
-        border-bottom: map-get(variables.$colors, primary-white) solid 4px;
-        
-        @include mixins.tablet {
-            width: auto;
-        }
+  &__link--active {
+    color: map-get(variables.$colors, primary-white);
+    font-weight: 700;
+    border-bottom: map-get(variables.$colors, primary-white) solid 4px;
+
+    @include mixins.tablet {
+      width: auto;
     }
+  }
 }
 
 .hero {
-    width: 100%;
-    height: 100%;
+  width: 100%;
+  height: 100%;
 
-    &__wrapper {
-        align-content: center;
-        color: map-get(variables.$colors, primary-white);
-        position: relative;
-        height: 12rem;
-        background-image: url(../assets/images/hero-bio.jpg), linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5));
-        background-blend-mode: overlay;
-        background-size: cover;
-        background-position-y: 40%;
-    
-        @include mixins.tablet {
-            width: auto;
-            height: 27rem;
-            background-position-y: 82%;
-        }
+  &__wrapper {
+    align-content: center;
+    color: map-get(variables.$colors, primary-white);
+    position: relative;
+    height: 12rem;
+    background-image: url(../assets/images/hero-bio.jpg),
+      linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-position-y: 40%;
 
-        @include mixins.tablet {
-
-            height: 37rem;
-            background-position-y: 22%;
-        }
+    @include mixins.tablet {
+      width: auto;
+      height: 27rem;
+      background-position-y: 82%;
     }
 
-   &__title {
+    @include mixins.tablet {
+      height: 37rem;
+      background-position-y: 22%;
+    }
+  }
+
+  &__title {
     padding: 0 1rem;
 
     @include mixins.tablet {
-        padding: 0 2.25rem;
+      padding: 0 2.25rem;
     }
 
     @include mixins.desktop {
-        padding: 0 7rem;
+      padding: 0 7rem;
     }
-   }
-}  
+  }
+}
 
 .main {
-    padding: 0 1rem;
+  padding: 0 1rem;
 
-    @include mixins.tablet {
-        padding: 0 2.25rem;
-    }
+  @include mixins.tablet {
+    padding: 0 2.25rem;
+  }
 
-    @include mixins.desktop {
-        padding: 0 7rem;
-    }
+  @include mixins.desktop {
+    padding: 0 7rem;
+  }
 }
 
 .about {
+  @include mixins.tablet {
+    padding: 0 3.5rem;
+  }
+
+  @include mixins.desktop {
+    padding: 0 6rem;
+  }
+
+  &__img {
+    width: 100%;
+
     @include mixins.tablet {
-        padding: 0 3.5rem;
+      height: 20rem;
+      object-fit: cover;
     }
 
     @include mixins.desktop {
-        padding: 0 6rem;
+      height: 28rem;
     }
+  }
 
-    &__img {
-        width: 100%;
-
-        @include mixins.tablet {
-            height: 20rem;
-            object-fit: cover;
-        }
-
-        @include mixins.desktop {
-            height: 28rem;
-        }
-    }
-
-    &__quote {
+  &__quote {
     padding: 1rem 0 1rem 0;
     @include mixins.font-style(h3-font-sizes, h3-line-heights, medium);
-  
+
     @include mixins.tablet {
-        font-size: 1.375rem;
-        line-height: 2rem;
+      font-size: 1.375rem;
+      line-height: 2rem;
+      font-weight: map-get(variables.$font-weights, medium);
+    }
+
+    &--source {
+      padding: 0;
+
+      @include mixins.tablet {
+        font-size: 0.875rem;
+        line-height: 1.375rem;
         font-weight: map-get(variables.$font-weights, medium);
+      }
     }
-
-        &--source {
-            padding: 0;
-
-            @include mixins.tablet {
-                font-size: .875rem;
-                line-height: 1.375rem;
-                font-weight: map-get(variables.$font-weights, medium);
-            }
-        }
-    }
+  }
 }
 
 .bio {
+  @include mixins.tablet {
+    display: flex;
+    gap: 2.25rem;
+  }
 
-    @include mixins.tablet {
-        display: flex;
-        gap: 2.25rem;
-    }
-
-    &__copy {
+  &__copy {
     padding-bottom: 1rem;
 
-        @include mixins.tablet {
-            padding-bottom: 2rem;
-        }
+    @include mixins.tablet {
+      padding-bottom: 2rem;
     }
+  }
 }
 
 .photos {
-    background-color: map-get(variables.$colors, secondary-light);
-    padding: 0 1rem 1rem 1rem;
+  background-color: map-get(variables.$colors, secondary-light);
+  padding: 0 1rem 1rem 1rem;
 
-    @include mixins.tablet {
-        padding: 0 2.25rem 0 2.25rem;
-    }
+  @include mixins.tablet {
+    padding: 0 2.25rem 0 2.25rem;
+  }
 
-    @include mixins.desktop {
-        padding: 0 7rem 0 7rem;
-    }
+  @include mixins.desktop {
+    padding: 0 7rem 0 7rem;
+  }
 }
 
 .gallery {
-    display: flex;
-    flex-direction: column;
-    row-gap: 1rem;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
 
-    @include mixins.tablet {
-        display: grid;
-        gap: 1.5rem;
-        padding-bottom: 2rem;
-        grid-template-columns: repeat(3, 1fr);
-    }
+  @include mixins.tablet {
+    display: grid;
+    gap: 1.5rem;
+    padding-bottom: 2rem;
+    grid-template-columns: repeat(3, 1fr);
+  }
 
-    &__img {
-        width: 100%;
-    }
+  &__img {
+    width: 100%;
+  }
 }
 
 .footer {
-    background-color: map-get(variables.$colors, primary-dark);
-    color: map-get(variables.$colors, primary-white);
-    padding: 0 1rem 2rem 1rem;
+  background-color: map-get(variables.$colors, primary-dark);
+  color: map-get(variables.$colors, primary-white);
+  padding: 0 1rem 2rem 1rem;
 
+  @include mixins.tablet {
+    padding: 2.5rem 2.25rem 2.5rem 2.25rem;
+  }
+
+  @include mixins.desktop {
+    padding: 2.5rem 7rem 2.5rem 7rem;
+  }
+
+  &__top {
     @include mixins.tablet {
-        padding: 2.5rem 2.25rem 2.5rem 2.25rem;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0 1.5rem;
+      align-items: center;
     }
 
     @include mixins.desktop {
-        padding: 2.5rem 7rem 2.5rem 7rem;
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
 
+  &__title {
+    @include mixins.tablet {
+      width: max-content;
+      padding: 0;
+    }
+  }
+
+  &__logo {
+    max-width: 7.5rem;
+    max-height: 1.25rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+
+    &--mobile {
+      @include mixins.tablet {
+        display: none;
+      }
     }
 
-    &__top {
+    &--tablet {
+      display: none;
 
-        @include mixins.tablet {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 0 1.5rem;
-            align-items: center;
-        }
+      @include mixins.tablet {
+        display: block;
+        justify-self: end;
+      }
 
-        @include mixins.desktop {
-            grid-template-columns: repeat(4, 1fr);
-        }
+      @include mixins.desktop {
+        display: none;
+      }
     }
 
-    &__title {
+    &--desktop {
+      display: none;
 
-        @include mixins.tablet {
-            width: max-content;
-            padding: 0;
-        }
+      @include mixins.desktop {
+        display: block;
+        justify-self: end;
+      }
     }
-
-    &__logo {
-        max-width: 7.5rem;
-        max-height: 1.25rem;
-        margin-top: 2rem;
-        margin-bottom: 1rem;
-
-        &--mobile {
-            @include mixins.tablet {
-                display: none;
-            }
-        }
-
-        &--tablet {
-            display: none;
-
-            @include mixins.tablet {
-                display: block;
-                justify-self: end;
-            }
-
-            @include mixins.desktop {
-                display: none;
-            }
-        }
-
-        &--desktop {
-            display: none;
-
-            @include mixins.desktop {
-                display: block;
-                justify-self: end;
-            }
-        }
-    }
+  }
 }
 
 .contact {
-    padding-bottom: 1rem;
+  padding-bottom: 1rem;
+
+  @include mixins.tablet {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    align-items: center;
+    padding-bottom: 2.5rem;
+  }
+
+  @include mixins.desktop {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  &__title {
+    font-size: map-get(variables.$font-sizes, footer-font-sizes-tablet);
 
     @include mixins.tablet {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 1.5rem;
-        align-items: center;
-        padding-bottom: 2.5rem;
+      padding: 1rem 0 1rem 0;
+      font-weight: map-get(variables.$font-weights, bold);
     }
-
-    @include mixins.desktop {
-        grid-template-columns: repeat(4, 1fr);
-    }
-
-    &__title {
-        font-size: map-get(variables.$font-sizes, footer-font-sizes-tablet);
-
-        @include mixins.tablet {
-            padding: 1rem 0 1rem 0;
-            font-weight: map-get(variables.$font-weights, bold);
-        }
-    }
-    &__location {
-        padding-bottom: 1rem;
-    }
+  }
+  &__location {
+    padding-bottom: 1rem;
+  }
 }
 
-.socials{
-
-    &__wrapper {
+.socials {
+  &__wrapper {
     display: flex;
     list-style-type: none;
     max-height: 1.5rem;
-    }
+  }
 
-    &__icons {
-        width: 1.5rem;
-        margin-right: 1.5rem;
-    }
+  &__icons {
+    width: 1.5rem;
+    margin-right: 1.5rem;
+  }
 }

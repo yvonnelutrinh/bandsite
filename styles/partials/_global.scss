@@ -1,70 +1,99 @@
-@use './variables';
-@use './mixins';
-@use './typography';
+@use "./variables";
+@use "./mixins";
+@use "./typography";
 
-* { 
-    margin: 0;
-    padding: 0;
-    text-decoration: none;
-    box-sizing: border-box; 
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  box-sizing: border-box;
 }
 
 h1 {
-    padding: 1.5rem 0 1rem 0;
+  padding: 1.5rem 0 1rem 0;
 
-    @include mixins.font-style(h1-font-sizes, h1-line-heights, bold);
-  
-    @include mixins.tablet {
-        padding: 3rem 0 2.25rem 0;
+  @include mixins.font-style(h1-font-sizes, h1-line-heights, bold);
 
-        @include mixins.font-style(h1-font-sizes-tablet, h1-line-heights-tablet, bold);
-    }
+  @include mixins.tablet {
+    padding: 3rem 0 2.25rem 0;
+
+    @include mixins.font-style(
+      h1-font-sizes-tablet,
+      h1-line-heights-tablet,
+      bold
+    );
   }
-  
+}
+
 h2 {
-    padding: 1.5rem 0 1rem 0;
+  padding: 1.5rem 0 1rem 0;
 
-    @include mixins.font-style(h2-font-sizes, h2-line-heights, bold);
-  
-    @include mixins.tablet {
-        padding: 3rem 0 2.25rem 0;
+  @include mixins.font-style(h2-font-sizes, h2-line-heights, bold);
 
-        @include mixins.font-style(h2-font-sizes-tablet, h2-line-heights-tablet, bold);
-    }
+  @include mixins.tablet {
+    padding: 3rem 0 2.25rem 0;
+
+    @include mixins.font-style(
+      h2-font-sizes-tablet,
+      h2-line-heights-tablet,
+      bold
+    );
+  }
 }
-  
+
 h3 {
-    padding: 1.5rem 0 1rem 0;
+  padding: 1.5rem 0 1rem 0;
 
-    @include mixins.font-style(h3-font-sizes, h3-line-heights, medium);
-  
-    @include mixins.tablet {
-        padding: 3rem 0 1.5rem 0;
+  @include mixins.font-style(h3-font-sizes, h3-line-heights, medium);
 
-        @include mixins.font-style(h3-font-sizes-tablet, h3-line-heights-tablet, medium);
-    }
+  @include mixins.tablet {
+    padding: 3rem 0 1.5rem 0;
+
+    @include mixins.font-style(
+      h3-font-sizes-tablet,
+      h3-line-heights-tablet,
+      medium
+    );
+  }
 }
-  
+
 body {
-    @include mixins.font-style(body-font-sizes, body-line-heights, normal);
-  
-    @include mixins.tablet {
-        @include mixins.font-style(body-font-sizes-tablet, body-line-heights-tablet, normal);
-    }
+  @include mixins.font-style(body-font-sizes, body-line-heights, normal);
+
+  @include mixins.tablet {
+    @include mixins.font-style(
+      body-font-sizes-tablet,
+      body-line-heights-tablet,
+      normal
+    );
+  }
 }
 
 footer {
-    @include mixins.font-style(body-font-sizes, footer-line-heights, normal);
-  
-    @include mixins.tablet {
-        @include mixins.font-style(footer-font-sizes-tablet, body-line-heights-tablet, normal);
-    }
+  @include mixins.font-style(body-font-sizes, footer-line-heights, normal);
+
+  @include mixins.tablet {
+    @include mixins.font-style(
+      footer-font-sizes-tablet,
+      body-line-heights-tablet,
+      normal
+    );
+  }
 }
-  
-button, .label {
-    @include mixins.font-style(labels-buttons-font-sizes, labels-buttons-line-heights, bold);
-  
-    @include mixins.tablet {
-        @include mixins.font-style(labels-buttons-font-sizes-tablet, labels-buttons-line-heights-tablet, bold);
-    }
+
+button,
+.label {
+  @include mixins.font-style(
+    labels-buttons-font-sizes,
+    labels-buttons-line-heights,
+    bold
+  );
+
+  @include mixins.tablet {
+    @include mixins.font-style(
+      labels-buttons-font-sizes-tablet,
+      labels-buttons-line-heights-tablet,
+      bold
+    );
+  }
 }
