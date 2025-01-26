@@ -188,9 +188,11 @@ button, .label {
   align-content: center;
   color: #ffffff;
   position: relative;
-  height: 10.5rem;
+  height: 12rem;
   background-image: url(../assets/images/hero-bio.jpg), linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
   background-blend-mode: overlay;
+  background-size: cover;
+  background-position-y: 40%;
 }
 .hero__title {
   padding: 0 16px;

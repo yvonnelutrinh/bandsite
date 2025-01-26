@@ -6,7 +6,6 @@
 .header {
     background-color: variables.$primary-dark;
     text-align: center;
-    // height: 5rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -84,9 +83,11 @@
     align-content: center;
     color: variables.$primary-white;
     position: relative;
-    height: 10.5rem;
+    height: 12rem;
     background-image: url(../assets/images/hero-bio.jpg), linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5));
     background-blend-mode: overlay;
+    background-size: cover;
+    background-position-y: 40%;
     // WIP - HACKY METHOD OF DOING OVERLAY? QA TEST
     // WIP JUST TO SEE,REFER TO FEEDBACK ON COFFEE SHOP/RESEARCH SETTING SECTION HEIGHT
    }
