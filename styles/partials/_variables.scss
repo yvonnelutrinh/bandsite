@@ -1,9 +1,11 @@
-$primary-dark: #323232; //primary text color for dark on light bg. dark bg color.
-$primary-grey: #afafaf; //secondary text color. inactive cta text color.
-$primary-white: #ffffff; //primary text color for light on dark bg. light primary color. active cta text color.
-$secondary-dark: #000000; //cta hover state.
-$secondary-grey: #e1e1e1; //divider line. form field outline.
-$secondary-light: #fafafa; //alternative light bg color.
+$colors: (
+    primary-dark: #323232, //primary text color for dark on light bg. dark bg color.
+    primary-grey: #afafaf, //secondary text color. inactive cta text color.
+    primary-white: #ffffff, //primary text color for light on dark bg. light primary color. active cta text color.
+    secondary-dark: #000000, //cta hover state.
+    secondary-grey: #e1e1e1, //divider line. form field outline.
+    secondary-light: #fafafa //alternative light bg color.
+);
 
 $font-sizes: (
     labels-buttons-font-sizes: 0.625rem,

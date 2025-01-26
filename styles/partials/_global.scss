@@ -10,9 +10,13 @@
 }
 
 h1 {
+    padding: 1.5rem 0 1rem 0;
+
     @include mixins.font-style(h1-font-sizes, h1-line-heights, bold);
   
     @include mixins.tablet {
+        padding: 3rem 0 2.25rem 0;
+
         @include mixins.font-style(h1-font-sizes-tablet, h1-line-heights-tablet, bold);
     }
   }
@@ -20,13 +24,11 @@ h1 {
 h2 {
     padding: 1.5rem 0 1rem 0;
 
-    @include mixins.tablet {
-        padding: 3rem 0 2rem 0;
-    }
-
     @include mixins.font-style(h2-font-sizes, h2-line-heights, bold);
   
     @include mixins.tablet {
+        padding: 3rem 0 2.25rem 0;
+
         @include mixins.font-style(h2-font-sizes-tablet, h2-line-heights-tablet, bold);
     }
 }
@@ -37,11 +39,9 @@ h3 {
     @include mixins.font-style(h3-font-sizes, h3-line-heights, medium);
   
     @include mixins.tablet {
-        @include mixins.font-style(h3-font-sizes-tablet, h3-line-heights-tablet, medium);
-    }
-
-    @include mixins.tablet {
         padding: 3rem 0 1.5rem 0;
+
+        @include mixins.font-style(h3-font-sizes-tablet, h3-line-heights-tablet, medium);
     }
 }
   
