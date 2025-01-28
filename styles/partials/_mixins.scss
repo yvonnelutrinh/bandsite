@@ -22,3 +22,17 @@
   line-height: map-get(variables.$line-heights, $line-height-key);
   font-weight: map-get(variables.$font-weights, $font-weight-key);
 }
+
+@mixin hero-image($page-title) {
+  .hero {
+    &__wrapper {
+      @if $page-title == "bio" {
+        background-image: url(../../assets/images/hero-bio.jpg),
+          linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+      } @else if $page-title == "shows" {
+        background-image: url(../../assets/images/hero-shows.jpg),
+          linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+      }
+    }
+  }
+}

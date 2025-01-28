@@ -69,6 +69,18 @@ body {
   }
 }
 
+main {
+  padding: 0 1rem;
+
+  @include mixins.tablet {
+    padding: 0 2.25rem;
+  }
+
+  @include mixins.desktop {
+    padding: 0 7rem;
+  }
+}
+
 footer {
   @include mixins.font-style(body-font-sizes, footer-line-heights, normal);
 
@@ -95,5 +107,239 @@ button,
       labels-buttons-line-heights-tablet,
       bold
     );
+  }
+}
+
+.header {
+  background-color: map-get(variables.$colors, primary-dark);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 1rem;
+
+  @include mixins.tablet {
+    flex-direction: row;
+    padding-top: 0;
+  }
+
+  @include mixins.desktop {
+    padding-left: 7rem;
+  }
+
+  &__wrapper {
+    align-content: center;
+
+    @include mixins.tablet {
+      margin-right: 5rem;
+      margin-left: 2.5rem;
+    }
+
+    @include mixins.desktop {
+      margin-right: 5rem;
+      margin-left: 0;
+    }
+  }
+
+  &__logo {
+    max-width: 7.5rem;
+    max-height: 1.25rem;
+  }
+}
+
+.navbar {
+  width: 100%;
+
+  @include mixins.tablet {
+    line-height: 1.5rem;
+  }
+
+  @include mixins.desktop {
+    line-height: 3.25rem;
+  }
+
+  &__wrapper {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+
+    @include mixins.tablet {
+      width: auto;
+      justify-content: left;
+    }
+  }
+
+  &__column {
+    width: 50%;
+    padding: 1rem 0;
+
+    @include mixins.tablet {
+      width: auto;
+      margin-right: 2.5rem;
+    }
+  }
+
+  &__column:hover {
+    border-bottom: map-get(variables.$colors, primary-white) solid 4px;
+  }
+
+  &__link {
+    color: map-get(variables.$colors, secondary-grey);
+  }
+
+  &__link--active {
+    color: map-get(variables.$colors, primary-white);
+    font-weight: 700;
+    border-bottom: map-get(variables.$colors, primary-white) solid 4px;
+
+    @include mixins.tablet {
+      width: auto;
+    }
+  }
+}
+
+.hero {
+  &__wrapper {
+    padding: 0 1rem;
+    align-content: center;
+    color: map-get(variables.$colors, primary-white);
+    position: relative;
+    height: 12rem;
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-position-y: 40%;
+
+    @include mixins.tablet {
+      width: auto;
+      height: 27rem;
+      background-position-y: 82%;
+      padding: 0 2.25rem;
+    }
+
+    @include mixins.desktop {
+      height: 37rem;
+      background-position-y: 22%;
+      padding: 0 7rem;
+    }
+  }
+
+  &__subtitle {
+    @include mixins.font-style(h3-font-sizes, h3-line-heights, medium);
+
+    @include mixins.tablet {
+      font-size: 1.375rem;
+      line-height: 2rem;
+      font-weight: map-get(variables.$font-weights, medium);
+    }
+  }
+}
+
+.footer {
+  background-color: map-get(variables.$colors, primary-dark);
+  color: map-get(variables.$colors, primary-white);
+  padding: 0 1rem 2rem 1rem;
+
+  @include mixins.tablet {
+    padding: 2.5rem 2.25rem 2.5rem 2.25rem;
+  }
+
+  @include mixins.desktop {
+    padding: 2.5rem 7rem 2.5rem 7rem;
+  }
+
+  &__top {
+    @include mixins.tablet {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0 1.5rem;
+      align-items: center;
+    }
+
+    @include mixins.desktop {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  &__title {
+    @include mixins.tablet {
+      width: max-content;
+      padding: 0;
+    }
+  }
+
+  &__logo {
+    max-width: 7.5rem;
+    max-height: 1.25rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+
+    &--mobile {
+      @include mixins.tablet {
+        display: none;
+      }
+    }
+
+    &--tablet {
+      display: none;
+
+      @include mixins.tablet {
+        display: block;
+        justify-self: end;
+      }
+
+      @include mixins.desktop {
+        display: none;
+      }
+    }
+
+    &--desktop {
+      display: none;
+
+      @include mixins.desktop {
+        display: block;
+        justify-self: end;
+      }
+    }
+  }
+}
+
+.contact {
+  padding-bottom: 1rem;
+
+  @include mixins.tablet {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    align-items: center;
+    padding-bottom: 2.5rem;
+  }
+
+  @include mixins.desktop {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  &__title {
+    font-size: map-get(variables.$font-sizes, footer-font-sizes-tablet);
+
+    @include mixins.tablet {
+      padding: 1rem 0 1rem 0;
+      font-weight: map-get(variables.$font-weights, bold);
+    }
+  }
+  &__location {
+    padding-bottom: 1rem;
+  }
+}
+
+.socials {
+  &__wrapper {
+    display: flex;
+    list-style-type: none;
+    max-height: 1.5rem;
+  }
+
+  &__icons {
+    width: 1.5rem;
+    margin-right: 1.5rem;
   }
 }

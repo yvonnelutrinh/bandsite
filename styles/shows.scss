@@ -1,0 +1,37 @@
+@use "./partials/global";
+@use "./partials/variables";
+@use "./partials/mixins";
+@use "./partials/typography";
+
+@include mixins.hero-image(shows);
+
+.hero {
+  &__wrapper {
+    height: 24rem;
+
+    @include mixins.tablet {
+      height: 29rem;
+    }
+
+    @include mixins.desktop {
+      display: flex;
+      align-items: center;
+      gap: 7rem;
+      height: 39rem;
+    }
+  }
+
+  &__title {
+    padding: 1rem 0 2.25rem 0;
+  }
+
+  &__embed {
+    @include mixins.tablet {
+      width: 20rem;
+    }
+
+    @include mixins.desktop {
+      width: 28rem;
+    }
+  }
+}
