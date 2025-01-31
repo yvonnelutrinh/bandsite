@@ -93,23 +93,47 @@ footer {
   }
 }
 
-button,
-.label {
+label {
   @include mixins.font-style(
-    labels-buttons-font-sizes,
+    labels-font-sizes,
     labels-buttons-line-heights,
     bold
   );
 
   @include mixins.tablet {
     @include mixins.font-style(
-      labels-buttons-font-sizes-tablet,
+      labels-font-sizes-tablet,
       labels-buttons-line-heights-tablet,
       bold
     );
   }
 }
 
+button {
+  text-transform: uppercase;
+  color: map-get(variables.$colors, primary-white);
+  background-color: map-get(variables.$colors, primary-dark);
+  height: 2.5rem;
+  border-radius: .25rem;
+  border-style: none;
+
+  @include mixins.font-style(
+    buttons-font-sizes,
+    labels-buttons-line-heights,
+    bold
+  );
+
+  @include mixins.tablet {
+    @include mixins.font-style(
+      buttons-font-sizes,
+      labels-buttons-line-heights-tablet,
+      bold
+    );
+
+    min-width: 9.375rem;
+    padding: 0 2rem;
+  }
+}
 .header {
   background-color: map-get(variables.$colors, primary-dark);
   text-align: center;

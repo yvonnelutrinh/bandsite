@@ -14,8 +14,9 @@ $colors: (
 );
 
 $font-sizes: (
-  labels-buttons-font-sizes: 0.625rem,
-  labels-buttons-font-sizes-tablet: 0.75rem,
+  labels-font-sizes: 0.625rem,
+  labels-font-sizes-tablet: 0.75rem,
+  buttons-font-sizes: 1rem, // enlarged button font-size to match mockup
   footer-font-sizes: 0.8125rem,
   footer-font-sizes-tablet: 0.875rem,
   body-font-sizes: 0.8125rem,

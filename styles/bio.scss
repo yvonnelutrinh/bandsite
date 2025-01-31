@@ -5,35 +5,60 @@
 
 @include mixins.hero-image(bio);
 
+input,
+textarea {
+  min-height: 2.25rem;
+  width: 100%;
+  border: solid 0.0625rem map-get(variables.$colors, secondary-grey);
+  padding: 0.75rem;
+  border-radius: 0.25rem;
+  background-color: map-get(variables.$colors, secondary-light);
+  @include mixins.font-style(body-font-sizes, body-line-heights, normal);
+
+  &::placeholder {
+    color: map-get(variables.$colors, primary-dark);
+  }
+
+  @include mixins.tablet {
+    min-height: 3rem;
+    padding: 1rem;
+    @include mixins.font-style(
+      body-font-sizes-tablet,
+      body-line-heights-tablet,
+      normal
+    );
+  }
+}
+
 .about {
   @include mixins.tablet {
-    padding: 0 3.5rem;
+    padding: 0 56px;
   }
 
   @include mixins.desktop {
-    padding: 0 6rem;
+    padding: 0 96px;
   }
 
   &__img {
     width: 100%;
 
     @include mixins.tablet {
-      height: 20rem;
+      height: 320px;
       object-fit: cover;
     }
 
     @include mixins.desktop {
-      height: 28rem;
+      height: 448px;
     }
   }
 
   &__quote {
-    padding: 1rem 0 1rem 0;
+    padding: 16px 0 16px 0;
     @include mixins.font-style(h3-font-sizes, h3-line-heights, medium);
 
     @include mixins.tablet {
-      font-size: 1.375rem;
-      line-height: 2rem;
+      font-size: 22px;
+      line-height: 32px;
       font-weight: map-get(variables.$font-weights, medium);
     }
 
@@ -41,8 +66,8 @@
       padding: 0;
 
       @include mixins.tablet {
-        font-size: 0.875rem;
-        line-height: 1.375rem;
+        font-size: 14px;
+        line-height: 22px;
         font-weight: map-get(variables.$font-weights, medium);
       }
     }
@@ -52,40 +77,40 @@
 .bio {
   @include mixins.tablet {
     display: flex;
-    gap: 2.25rem;
+    gap: 36px;
   }
 
   &__copy {
-    padding-bottom: 1rem;
+    padding-bottom: 16px;
 
     @include mixins.tablet {
-      padding-bottom: 2rem;
+      padding-bottom: 32px;
     }
   }
 }
 
 .photos {
   background-color: map-get(variables.$colors, secondary-light);
-  padding: 0 1rem 1rem 1rem;
+  padding: 0 16px 16px 16px;
 
   @include mixins.tablet {
-    padding: 0 2.25rem;
+    padding: 0 36px;
   }
 
   @include mixins.desktop {
-    padding: 0 7rem;
+    padding: 0 112px;
   }
 }
 
 .gallery {
   display: flex;
   flex-direction: column;
-  row-gap: 1rem;
+  row-gap: 16px;
 
   @include mixins.tablet {
     display: grid;
-    gap: 1.5rem;
-    padding-bottom: 2rem;
+    gap: 24px;
+    padding-bottom: 32px;
     grid-template-columns: repeat(3, 1fr);
   }
 
@@ -98,7 +123,7 @@
   padding: 0 1rem 1rem 1rem;
 
   @include mixins.tablet {
-    padding: 0 2.25rem;
+    padding: 0 2.25rem 2.25rem 2.25rem;
   }
 
   @include mixins.desktop {
@@ -111,5 +136,137 @@
     @include mixins.tablet {
       padding: 3rem 0 2.25rem 0;
     }
+  }
+}
+
+.form {
+  display: flex;
+  gap: 1rem;
+
+  @include mixins.tablet {
+    padding: 0 3rem;
+  }
+
+  @include mixins.desktop {
+    padding: 0 17rem;
+    margin-bottom: 1.5rem;
+  }
+
+  &__avatar {
+    background-image: url(../assets/images/Mohan-muruge.jpg);
+    border-radius: 50%;
+    min-width: 2.25rem;
+    height: 2.25rem;
+    background-size: cover;
+    background-position-x: 22%;
+    margin-top: 1.25rem;
+
+    @include mixins.tablet {
+      min-width: 3rem;
+      height: 3rem;
+      margin-top: 1.5rem;
+      background-size: auto 3.5rem;
+      background-position-x: 29%;
+      background-position-y: 62%;
+    }
+  }
+
+  &__contents {
+    width: 100%;
+  }
+
+  &__fields {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__input {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+
+    @include mixins.tablet {
+      margin-bottom: 1.5rem;
+    }
+  }
+
+  &__label {
+    text-transform: uppercase;
+    color: map-get(variables.$colors, primary-grey);
+    padding-bottom: 0.25rem;
+  }
+
+  &__input-comment {
+    height: 6rem;
+  }
+
+  &__button {
+    @include mixins.tablet {
+      padding: 0px 2.5rem;
+      align-self: end;
+      margin-top: 0.25rem;
+    }
+
+    @include mixins.desktop {
+      padding: 0px 2.25rem;
+    }
+  }
+}
+
+.comments-wrapper {
+  @include mixins.tablet {
+    padding: 0 3rem;
+  }
+
+  @include mixins.desktop {
+    padding: 0 17rem 2.25rem 17rem;
+  }
+}
+
+.comment {
+  display: flex;
+  gap: 1rem;
+  border-top: 0.0625rem map-get(variables.$colors, secondary-grey) solid;
+  margin-top: 1rem;
+  padding-top: 1rem;
+
+  @include mixins.tablet {
+    margin-top: 1.5rem;
+  }
+
+  @include mixins.desktop {
+    padding: 1.5rem 0;
+    margin: 0;
+  }
+
+  &__avatar {
+    border-radius: 50%;
+    min-width: 2.25rem;
+    height: 2.25rem;
+    background-color: map-get(variables.$colors, secondary-grey);
+
+    @include mixins.tablet {
+      min-width: 3rem;
+      height: 3rem;
+    }
+  }
+
+  &__entry {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 0.5rem;
+  }
+
+  &__name {
+    font-weight: map-get(variables.$font-weights, medium);
+  }
+
+  &__date {
+    color: map-get(variables.$colors, primary-grey);
+  }
+
+  &--last {
+    border-bottom: 0.0625rem map-get(variables.$colors, secondary-grey) solid;
+    padding-bottom: 1rem;
   }
 }
