@@ -115,20 +115,47 @@ footer {
   }
 }
 
-button,
+label,
 .label {
+  padding: 0;
+  text-transform: uppercase;
+  color: #afafaf;
+  padding-bottom: 0.25rem;
   font-family: "Nunito Sans", sans-serif;
   font-size: 0.625rem;
   line-height: 1.25rem;
   font-weight: 700;
 }
 @media (min-width: 768px) {
-  button,
+  label,
   .label {
     font-family: "Nunito Sans", sans-serif;
     font-size: 0.75rem;
     line-height: 1.25rem;
     font-weight: 700;
+  }
+}
+
+button {
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: #323232;
+  height: 2.5rem;
+  border-radius: 0.25rem;
+  border-style: none;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 1rem;
+  line-height: 1.25rem;
+  font-weight: 700;
+}
+@media (min-width: 768px) {
+  button {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 1rem;
+    line-height: 1.25rem;
+    font-weight: 700;
+    min-width: 9.375rem;
+    padding: 0 2rem;
   }
 }
 
@@ -403,4 +430,75 @@ button,
   .hero__embed {
     width: 28rem;
   }
+}
+
+.content {
+  padding: 2rem 0 1rem 0;
+}
+@media (min-width: 768px) {
+  .content {
+    padding: 3rem 1rem 2.25rem 1rem;
+  }
+}
+@media (min-width: 1280px) {
+  .content {
+    display: flex;
+    padding: 3rem 7rem 2.25rem 7rem;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+}
+.content__title {
+  padding: 0 1rem 0.75rem 1rem;
+}
+@media (min-width: 1280px) {
+  .content__title {
+    padding: 0;
+  }
+}
+
+@media (min-width: 1280px) {
+  .shows {
+    width: 73%;
+  }
+}
+.shows__header-wrapper {
+  display: none;
+}
+@media (min-width: 768px) {
+  .shows__header-wrapper {
+    display: flex;
+    padding: 1.25rem 1rem 1rem 1rem;
+  }
+}
+.shows__header {
+  width: 25%;
+}
+
+.show {
+  padding: 1.25rem 1rem 1rem 1rem;
+  border-bottom: 0.0625rem #e1e1e1 solid;
+}
+@media (min-width: 768px) {
+  .show {
+    display: flex;
+    align-items: baseline;
+    padding: 0.5rem 1rem 0.5rem 1rem;
+  }
+}
+.show__wrapper {
+  padding-bottom: 1rem;
+  width: 25%;
+}
+@media (min-width: 768px) {
+  .show__header {
+    display: none;
+  }
+}
+.show__date {
+  font-weight: 700;
+}
+.show__button {
+  width: 100%;
+  margin-top: 0.25rem;
 }/*# sourceMappingURL=shows.css.map */

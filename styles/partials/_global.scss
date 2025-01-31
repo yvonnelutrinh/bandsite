@@ -93,7 +93,14 @@ footer {
   }
 }
 
-label {
+label,
+.label {
+  // label class added for text that use label styling
+  padding: 0;
+  text-transform: uppercase;
+  color: map-get(variables.$colors, primary-grey);
+  padding-bottom: 0.25rem;
+
   @include mixins.font-style(
     labels-font-sizes,
     labels-buttons-line-heights,
@@ -114,7 +121,7 @@ button {
   color: map-get(variables.$colors, primary-white);
   background-color: map-get(variables.$colors, primary-dark);
   height: 2.5rem;
-  border-radius: .25rem;
+  border-radius: 0.25rem;
   border-style: none;
 
   @include mixins.font-style(
@@ -134,6 +141,7 @@ button {
     padding: 0 2rem;
   }
 }
+
 .header {
   background-color: map-get(variables.$colors, primary-dark);
   text-align: center;

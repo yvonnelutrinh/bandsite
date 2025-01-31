@@ -115,14 +115,20 @@ footer {
   }
 }
 
-label {
+label,
+.label {
+  padding: 0;
+  text-transform: uppercase;
+  color: #afafaf;
+  padding-bottom: 0.25rem;
   font-family: "Nunito Sans", sans-serif;
   font-size: 0.625rem;
   line-height: 1.25rem;
   font-weight: 700;
 }
 @media (min-width: 768px) {
-  label {
+  label,
+  .label {
     font-family: "Nunito Sans", sans-serif;
     font-size: 0.75rem;
     line-height: 1.25rem;
@@ -597,11 +603,6 @@ textarea::placeholder {
   .form__input {
     margin-bottom: 1.5rem;
   }
-}
-.form__label {
-  text-transform: uppercase;
-  color: #afafaf;
-  padding-bottom: 0.25rem;
 }
 .form__input-comment {
   height: 6rem;

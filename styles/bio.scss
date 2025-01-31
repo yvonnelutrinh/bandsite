@@ -190,12 +190,6 @@ textarea {
     }
   }
 
-  &__label {
-    text-transform: uppercase;
-    color: map-get(variables.$colors, primary-grey);
-    padding-bottom: 0.25rem;
-  }
-
   &__input-comment {
     height: 6rem;
   }
