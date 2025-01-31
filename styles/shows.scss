@@ -70,7 +70,7 @@
 
     @include mixins.tablet{
       display: flex;
-      padding: 1.25rem 1rem 1rem 1rem;
+      padding: 1.25rem 1rem 0 1rem;
     }
   }
 
@@ -80,18 +80,32 @@
 }
 
 .show {
-  padding: 1.25rem 1rem 1rem 1rem;
+  padding: 1rem 1rem 1rem 1rem;
   border-bottom: 0.0625rem map-get(variables.$colors, secondary-grey) solid;
 
   @include mixins.tablet {
     display: flex;
     align-items: baseline;
-    padding: 0.5rem 1rem 0.5rem 1rem;
+    padding: 1rem 1.125rem 1rem 1.125rem; // top and bottom padding for tablet and desktop reduced to match mockup
+
+    &:hover {
+      background-color: map-get(variables.$colors, secondary-light);
+    }
+  
+  &--selected {
+    @include mixins.tablet {
+      background-color: map-get(variables.$colors, secondary-grey);
+    }
+  }  
   }
 
   &__wrapper {
-    padding-bottom: 1rem;
+    padding: 0.25rem 0 1rem 0;
     width: 25%;
+  
+    @include mixins.tablet {
+      padding: 0;
+    }
   }
 
   &__header {
