@@ -49,10 +49,10 @@
     justify-content: space-between;
     align-items: baseline;
   }
-  
+
   &__title {
     padding: 0 1rem 0.75rem 1rem;
-  
+
     @include mixins.desktop {
       padding: 0;
     }
@@ -60,26 +60,25 @@
 }
 
 .shows {
-
   @include mixins.desktop {
     width: 73%;
   }
 
-  &__header-wrapper {
+  &__headers {
     display: none;
 
-    @include mixins.tablet{
+    @include mixins.tablet {
       display: flex;
       padding: 1.25rem 1rem 0 1rem;
     }
   }
 
-  &__header {
+  &__title {
     width: 25%;
   }
 }
 
-.show {
+.show-content {
   padding: 1rem 1rem 1rem 1rem;
   border-bottom: 0.0625rem map-get(variables.$colors, secondary-grey) solid;
 
@@ -91,26 +90,29 @@
     &:hover {
       background-color: map-get(variables.$colors, secondary-light);
     }
-  
-  &--selected {
-    @include mixins.tablet {
-      background-color: map-get(variables.$colors, secondary-grey);
+
+    &--selected {
+      @include mixins.tablet {
+        background-color: map-get(
+          variables.$colors,
+          secondary-grey
+        ) !important; // important overrides hover
+      }
     }
-  }  
   }
 
   &__wrapper {
     padding: 0.25rem 0 1rem 0;
-    width: 25%;
-  
+
     @include mixins.tablet {
       padding: 0;
+      width: 25%;
     }
   }
 
   &__header {
-    @include mixins.tablet{
-      display:none;
+    @include mixins.tablet {
+      display: none;
     }
   }
 

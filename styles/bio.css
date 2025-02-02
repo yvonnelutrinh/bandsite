@@ -661,7 +661,10 @@ textarea::placeholder {
     height: 3rem;
   }
 }
-.comment__entry {
+.comment__contents {
+  width: 100%;
+}
+.comment__label {
   display: flex;
   justify-content: space-between;
   padding-bottom: 0.5rem;

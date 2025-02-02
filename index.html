@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./styles/bio.css" />
-    <script href="./scripts/index.js" defer></script>
+    <script src="./scripts/index.js" defer></script>
     <title>BandSite - Biography</title>
   </head>
   <body>
@@ -156,56 +156,33 @@
       <div class="form">
         <div class="form__avatar"></div>
         <div class="form__contents">
-          <form class="form__fields" id="commentForm">
+          <form class="form__fields" id="comment-form">
             <div class="form__input">
               <label for="addName">Name</label>
-              <input type="text" name="addName" placeholder="Enter your name" />
+              <input
+                type="text"
+                name="addName"
+                id="name"
+                placeholder="Enter your name"
+                required
+              />
             </div>
             <div class="form__input">
               <label for="addComment">Comment</label>
               <textarea
                 class="form__input-comment"
-                form="commentForm"
+                form="comment-form"
                 name="addComment"
+                id="comment"
                 placeholder="Add a new comment"
+                required
               ></textarea>
             </div>
             <button class="form__button" type="submit">Comment</button>
           </form>
         </div>
       </div>
-      <div class="comments-wrapper">
-        <div class="comment">
-          <div class="comment__avatar"></div>
-          <div class="comment__contents">
-            <div class="comment__entry">
-              <p class="comment__name">firstName lastName</p>
-              <p class="comment__date">DD/MM/YYYY</p>
-            </div>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci,
-              repellat veniam? Ea quo placeat libero necessitatibus, fugit nihil
-              ad quaerat. In minima debitis, iste expedita facere aliquid!
-              Maxime, sapiente tempora.
-            </p>
-          </div>
-        </div>
-        <div class="comment comment--last">
-          <div class="comment__avatar"></div>
-          <div class="comment__contents">
-            <div class="comment__entry">
-              <p class="comment__name">firstName lastName</p>
-              <p class="comment__date">DD/MM/YYYY</p>
-            </div>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci,
-              repellat veniam? Ea quo placeat libero necessitatibus, fugit nihil
-              ad quaerat. In minima debitis, iste expedita facere aliquid!
-              Maxime, sapiente tempora.
-            </p>
-          </div>
-        </div>
-      </div>
+      <div class="comments-wrapper"></div>
     </section>
     <footer>
       <section class="footer">

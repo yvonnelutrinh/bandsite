@@ -462,56 +462,56 @@ button {
     width: 73%;
   }
 }
-.shows__header-wrapper {
+.shows__headers {
   display: none;
 }
 @media (min-width: 768px) {
-  .shows__header-wrapper {
+  .shows__headers {
     display: flex;
     padding: 1.25rem 1rem 0 1rem;
   }
 }
-.shows__header {
+.shows__title {
   width: 25%;
 }
 
-.show {
+.show-content {
   padding: 1rem 1rem 1rem 1rem;
   border-bottom: 0.0625rem #e1e1e1 solid;
 }
 @media (min-width: 768px) {
-  .show {
+  .show-content {
     display: flex;
     align-items: baseline;
     padding: 1rem 1.125rem 1rem 1.125rem;
   }
-  .show:hover {
+  .show-content:hover {
     background-color: #fafafa;
   }
 }
 @media (min-width: 768px) and (min-width: 768px) {
-  .show--selected {
-    background-color: #e1e1e1;
+  .show-content--selected {
+    background-color: #e1e1e1 !important;
   }
 }
-.show__wrapper {
+.show-content__wrapper {
   padding: 0.25rem 0 1rem 0;
-  width: 25%;
 }
 @media (min-width: 768px) {
-  .show__wrapper {
+  .show-content__wrapper {
     padding: 0;
+    width: 25%;
   }
 }
 @media (min-width: 768px) {
-  .show__header {
+  .show-content__header {
     display: none;
   }
 }
-.show__date {
+.show-content__date {
   font-weight: 700;
 }
-.show__button {
+.show-content__button {
   width: 100%;
   margin-top: 0.25rem;
 }/*# sourceMappingURL=shows.css.map */

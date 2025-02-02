@@ -245,7 +245,11 @@ textarea {
     }
   }
 
-  &__entry {
+  &__contents {
+    width: 100%;
+  }
+
+  &__label {
     display: flex;
     justify-content: space-between;
     padding-bottom: 0.5rem;
