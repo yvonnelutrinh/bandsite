@@ -1,28 +1,28 @@
 @use "./partials/global";
-@use "./partials/variables";
-@use "./partials/mixins";
+@use "./partials/variables" as *;
+@use "./partials/mixins" as *;
 @use "./partials/typography";
 
-@include mixins.hero-image(bio);
+@include hero-image(bio);
 
 input,
 textarea {
   min-height: 2.25rem;
   width: 100%;
-  border: solid 0.0625rem map-get(variables.$colors, secondary-grey);
+  border: solid 0.0625rem map-get($colors, secondary-grey);
   padding: 0.75rem;
   border-radius: 0.25rem;
-  background-color: map-get(variables.$colors, secondary-light);
-  @include mixins.font-style(body-font-sizes, body-line-heights, normal);
+  background-color: map-get($colors, secondary-light);
+  @include font-style(body-font-sizes, body-line-heights, normal);
 
   &::placeholder {
-    color: map-get(variables.$colors, primary-dark);
+    color: map-get($colors, primary-dark);
   }
 
-  @include mixins.tablet {
+  @include tablet {
     min-height: 3rem;
     padding: 1rem;
-    @include mixins.font-style(
+    @include font-style(
       body-font-sizes-tablet,
       body-line-heights-tablet,
       normal
@@ -31,86 +31,86 @@ textarea {
 }
 
 .about {
-  @include mixins.tablet {
-    padding: 0 56px;
+  @include tablet {
+    padding: 0 3.5rem;
   }
 
-  @include mixins.desktop {
-    padding: 0 96px;
+  @include desktop {
+    padding: 0 6rem;
   }
 
   &__img {
     width: 100%;
 
-    @include mixins.tablet {
-      height: 320px;
+    @include tablet {
+      height: 20rem;
       object-fit: cover;
     }
 
-    @include mixins.desktop {
-      height: 448px;
+    @include desktop {
+      height: 28rem;
     }
   }
 
   &__quote {
-    padding: 16px 0 16px 0;
-    @include mixins.font-style(h3-font-sizes, h3-line-heights, medium);
+    padding: 1rem 0 1rem 0;
+    @include font-style(h3-font-sizes, h3-line-heights, medium);
 
-    @include mixins.tablet {
-      font-size: 22px;
-      line-height: 32px;
-      font-weight: map-get(variables.$font-weights, medium);
+    @include tablet {
+      font-size: 1.375rem;
+      line-height: 2rem;
+      font-weight: map-get($font-weights, medium);
     }
 
     &--source {
       padding: 0;
 
-      @include mixins.tablet {
-        font-size: 14px;
-        line-height: 22px;
-        font-weight: map-get(variables.$font-weights, medium);
+      @include tablet {
+        font-size: .875rem;
+        line-height: 1.375rem;
+        font-weight: map-get($font-weights, medium);
       }
     }
   }
 }
 
 .bio {
-  @include mixins.tablet {
+  @include tablet {
     display: flex;
-    gap: 36px;
+    gap: 2.25rem;
   }
 
   &__copy {
-    padding-bottom: 16px;
+    padding-bottom: 1rem;
 
-    @include mixins.tablet {
-      padding-bottom: 32px;
+    @include tablet {
+      padding-bottom: 2rem;
     }
   }
 }
 
 .photos {
-  background-color: map-get(variables.$colors, secondary-light);
-  padding: 0 16px 16px 16px;
+  background-color: map-get($colors, secondary-light);
+  padding: 0 1rem 1rem 1rem;
 
-  @include mixins.tablet {
-    padding: 0 36px;
+  @include tablet {
+    padding: 0 2.25rem;
   }
 
-  @include mixins.desktop {
-    padding: 0 112px;
+  @include desktop {
+    padding: 0 7rem;
   }
 }
 
 .gallery {
   display: flex;
   flex-direction: column;
-  row-gap: 16px;
+  row-gap: 1rem;
 
-  @include mixins.tablet {
+  @include tablet {
     display: grid;
-    gap: 24px;
-    padding-bottom: 32px;
+    gap: 1.5rem;
+    padding-bottom: 2rem;
     grid-template-columns: repeat(3, 1fr);
   }
 
@@ -122,18 +122,18 @@ textarea {
 .conversation {
   padding: 0 1rem 1rem 1rem;
 
-  @include mixins.tablet {
+  @include tablet {
     padding: 0 2.25rem 2.25rem 2.25rem;
   }
 
-  @include mixins.desktop {
+  @include desktop {
     padding: 0 7rem;
   }
 
   &__title {
     padding: 1rem 0;
 
-    @include mixins.tablet {
+    @include tablet {
       padding: 3rem 0 2.25rem 0;
     }
   }
@@ -143,11 +143,11 @@ textarea {
   display: flex;
   gap: 1rem;
 
-  @include mixins.tablet {
+  @include tablet {
     padding: 0 3rem;
   }
 
-  @include mixins.desktop {
+  @include desktop {
     padding: 0 17rem;
     margin-bottom: 1.5rem;
   }
@@ -161,7 +161,7 @@ textarea {
     background-position-x: 22%;
     margin-top: 1.25rem;
 
-    @include mixins.tablet {
+    @include tablet {
       min-width: 3rem;
       height: 3rem;
       margin-top: 1.5rem;
@@ -185,7 +185,7 @@ textarea {
     flex-direction: column;
     margin-bottom: 1rem;
 
-    @include mixins.tablet {
+    @include tablet {
       margin-bottom: 1.5rem;
     }
   }
@@ -195,24 +195,24 @@ textarea {
   }
 
   &__button {
-    @include mixins.tablet {
-      padding: 0px 2.5rem;
+    @include tablet {
+      padding: 0 2.5rem;
       align-self: end;
       margin-top: 0.25rem;
     }
 
-    @include mixins.desktop {
-      padding: 0px 2.25rem;
+    @include desktop {
+      padding: 0 2.25rem;
     }
   }
 }
 
 .comments-wrapper {
-  @include mixins.tablet {
+  @include tablet {
     padding: 0 3rem;
   }
 
-  @include mixins.desktop {
+  @include desktop {
     padding: 0 17rem 2.25rem 17rem;
   }
 }
@@ -220,15 +220,15 @@ textarea {
 .comment {
   display: flex;
   gap: 1rem;
-  border-top: 0.0625rem map-get(variables.$colors, secondary-grey) solid;
+  border-top: 0.0625rem map-get($colors, secondary-grey) solid;
   margin-top: 1rem;
   padding-top: 1rem;
 
-  @include mixins.tablet {
+  @include tablet {
     margin-top: 1.5rem;
   }
 
-  @include mixins.desktop {
+  @include desktop {
     padding: 1.5rem 0;
     margin: 0;
   }
@@ -237,9 +237,9 @@ textarea {
     border-radius: 50%;
     min-width: 2.25rem;
     height: 2.25rem;
-    background-color: map-get(variables.$colors, secondary-grey);
+    background-color: map-get($colors, secondary-grey);
 
-    @include mixins.tablet {
+    @include tablet {
       min-width: 3rem;
       height: 3rem;
     }
@@ -256,15 +256,15 @@ textarea {
   }
 
   &__name {
-    font-weight: map-get(variables.$font-weights, medium);
+    font-weight: map-get($font-weights, medium);
   }
 
   &__date {
-    color: map-get(variables.$colors, primary-grey);
+    color: map-get($colors, primary-grey);
   }
 
   &--last {
-    border-bottom: 0.0625rem map-get(variables.$colors, secondary-grey) solid;
+    border-bottom: 0.0625rem map-get($colors, secondary-grey) solid;
     padding-bottom: 1rem;
   }
 }

@@ -233,7 +233,7 @@ button {
   }
 }
 .navbar__column:hover {
-  border-bottom: #ffffff solid 4px;
+  border-bottom: #ffffff solid 0.25rem;
 }
 .navbar__link {
   color: #e1e1e1;
@@ -241,7 +241,7 @@ button {
 .navbar__link--active {
   color: #ffffff;
   font-weight: 700;
-  border-bottom: #ffffff solid 4px;
+  border-bottom: #ffffff solid 0.25rem;
 }
 @media (min-width: 768px) {
   .navbar__link--active {

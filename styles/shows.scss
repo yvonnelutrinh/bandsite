@@ -1,19 +1,19 @@
 @use "./partials/global";
-@use "./partials/variables";
-@use "./partials/mixins";
+@use "./partials/variables" as *;
+@use "./partials/mixins" as *;
 @use "./partials/typography";
 
-@include mixins.hero-image(shows);
+@include hero-image(shows);
 
 .hero {
   &__wrapper {
     height: 24rem;
 
-    @include mixins.tablet {
+    @include tablet {
       height: 29rem;
     }
 
-    @include mixins.desktop {
+    @include desktop {
       display: flex;
       align-items: center;
       gap: 7rem;
@@ -26,11 +26,11 @@
   }
 
   &__embed {
-    @include mixins.tablet {
+    @include tablet {
       width: 20rem;
     }
 
-    @include mixins.desktop {
+    @include desktop {
       width: 28rem;
     }
   }
@@ -39,11 +39,11 @@
 .content {
   padding: 2rem 0 1rem 0;
 
-  @include mixins.tablet {
+  @include tablet {
     padding: 3rem 1rem 2.25rem 1rem;
   }
 
-  @include mixins.desktop {
+  @include desktop {
     display: flex;
     padding: 3rem 7rem 2.25rem 7rem;
     justify-content: space-between;
@@ -53,21 +53,21 @@
   &__title {
     padding: 0 1rem 0.75rem 1rem;
 
-    @include mixins.desktop {
+    @include desktop {
       padding: 0;
     }
   }
 }
 
 .shows {
-  @include mixins.desktop {
+  @include desktop {
     width: 73%;
   }
 
   &__headers {
     display: none;
 
-    @include mixins.tablet {
+    @include tablet {
       display: flex;
       padding: 1.25rem 1rem 0 1rem;
     }
@@ -80,21 +80,21 @@
 
 .show-content {
   padding: 1rem 1rem 1rem 1rem;
-  border-bottom: 0.0625rem map-get(variables.$colors, secondary-grey) solid;
+  border-bottom: 0.0625rem map-get($colors, secondary-grey) solid;
 
-  @include mixins.tablet {
+  @include tablet {
     display: flex;
     align-items: baseline;
     padding: 1rem 1.125rem 1rem 1.125rem; // top and bottom padding for tablet and desktop reduced to match mockup
 
     &:hover {
-      background-color: map-get(variables.$colors, secondary-light);
+      background-color: map-get($colors, secondary-light);
     }
 
     &--selected {
-      @include mixins.tablet {
+      @include tablet {
         background-color: map-get(
-          variables.$colors,
+          $colors,
           secondary-grey
         ) !important; // important overrides hover
       }
@@ -104,20 +104,20 @@
   &__wrapper {
     padding: 0.25rem 0 1rem 0;
 
-    @include mixins.tablet {
+    @include tablet {
       padding: 0;
       width: 25%;
     }
   }
 
   &__header {
-    @include mixins.tablet {
+    @include tablet {
       display: none;
     }
   }
 
   &__date {
-    font-weight: map-get(variables.$font-weights, bold);
+    font-weight: map-get($font-weights, bold);
   }
 
   &__button {

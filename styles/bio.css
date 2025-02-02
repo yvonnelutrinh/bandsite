@@ -233,7 +233,7 @@ button {
   }
 }
 .navbar__column:hover {
-  border-bottom: #ffffff solid 4px;
+  border-bottom: #ffffff solid 0.25rem;
 }
 .navbar__link {
   color: #e1e1e1;
@@ -241,7 +241,7 @@ button {
 .navbar__link--active {
   color: #ffffff;
   font-weight: 700;
-  border-bottom: #ffffff solid 4px;
+  border-bottom: #ffffff solid 0.25rem;
 }
 @media (min-width: 768px) {
   .navbar__link--active {
@@ -436,12 +436,12 @@ textarea::placeholder {
 
 @media (min-width: 768px) {
   .about {
-    padding: 0 56px;
+    padding: 0 3.5rem;
   }
 }
 @media (min-width: 1280px) {
   .about {
-    padding: 0 96px;
+    padding: 0 6rem;
   }
 }
 .about__img {
@@ -449,18 +449,18 @@ textarea::placeholder {
 }
 @media (min-width: 768px) {
   .about__img {
-    height: 320px;
+    height: 20rem;
     -o-object-fit: cover;
        object-fit: cover;
   }
 }
 @media (min-width: 1280px) {
   .about__img {
-    height: 448px;
+    height: 28rem;
   }
 }
 .about__quote {
-  padding: 16px 0 16px 0;
+  padding: 1rem 0 1rem 0;
   font-family: "Nunito Sans", sans-serif;
   font-size: 0.875rem;
   line-height: 1.375rem;
@@ -468,8 +468,8 @@ textarea::placeholder {
 }
 @media (min-width: 768px) {
   .about__quote {
-    font-size: 22px;
-    line-height: 32px;
+    font-size: 1.375rem;
+    line-height: 2rem;
     font-weight: 500;
   }
 }
@@ -478,8 +478,8 @@ textarea::placeholder {
 }
 @media (min-width: 768px) {
   .about__quote--source {
-    font-size: 14px;
-    line-height: 22px;
+    font-size: 0.875rem;
+    line-height: 1.375rem;
     font-weight: 500;
   }
 }
@@ -487,43 +487,43 @@ textarea::placeholder {
 @media (min-width: 768px) {
   .bio {
     display: flex;
-    gap: 36px;
+    gap: 2.25rem;
   }
 }
 .bio__copy {
-  padding-bottom: 16px;
+  padding-bottom: 1rem;
 }
 @media (min-width: 768px) {
   .bio__copy {
-    padding-bottom: 32px;
+    padding-bottom: 2rem;
   }
 }
 
 .photos {
   background-color: #fafafa;
-  padding: 0 16px 16px 16px;
+  padding: 0 1rem 1rem 1rem;
 }
 @media (min-width: 768px) {
   .photos {
-    padding: 0 36px;
+    padding: 0 2.25rem;
   }
 }
 @media (min-width: 1280px) {
   .photos {
-    padding: 0 112px;
+    padding: 0 7rem;
   }
 }
 
 .gallery {
   display: flex;
   flex-direction: column;
-  row-gap: 16px;
+  row-gap: 1rem;
 }
 @media (min-width: 768px) {
   .gallery {
     display: grid;
-    gap: 24px;
-    padding-bottom: 32px;
+    gap: 1.5rem;
+    padding-bottom: 2rem;
     grid-template-columns: repeat(3, 1fr);
   }
 }
@@ -609,14 +609,14 @@ textarea::placeholder {
 }
 @media (min-width: 768px) {
   .form__button {
-    padding: 0px 2.5rem;
+    padding: 0 2.5rem;
     align-self: end;
     margin-top: 0.25rem;
   }
 }
 @media (min-width: 1280px) {
   .form__button {
-    padding: 0px 2.25rem;
+    padding: 0 2.25rem;
   }
 }
 

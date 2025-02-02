@@ -209,10 +209,10 @@ button {
       width: auto;
       margin-right: 2.5rem;
     }
-  }
 
-  &__column:hover {
-    border-bottom: map-get(variables.$colors, primary-white) solid 4px;
+    &:hover {
+      border-bottom: map-get(variables.$colors, primary-white) solid .25rem;
+    }
   }
 
   &__link {
@@ -222,7 +222,7 @@ button {
   &__link--active {
     color: map-get(variables.$colors, primary-white);
     font-weight: 700;
-    border-bottom: map-get(variables.$colors, primary-white) solid 4px;
+    border-bottom: map-get(variables.$colors, primary-white) solid .25rem;
 
     @include mixins.tablet {
       width: auto;
