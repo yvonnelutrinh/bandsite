@@ -4,7 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./styles/bio.css" />
-    <script src="./scripts/index.js" defer></script>
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+    <script src="./scripts/band-site-api.js" type="module" defer></script>
+    <script src="./scripts/index.js" type="module" defer></script>
     <title>BandSite - Biography</title>
   </head>
   <body>
@@ -248,8 +250,11 @@
           </section>
         </div>
         <a href="../index.html">
-          <img class="footer__logo footer__logo--mobile" src="./assets/logos/Logo-bandsite.svg" alt="BandSite logo" />
-
+          <img
+            class="footer__logo footer__logo--mobile"
+            src="./assets/logos/Logo-bandsite.svg"
+            alt="BandSite logo"
+          />
         </a>
         <p>Copyright The Bees Knees © 2023 All Rights Reserved</p>
       </div>
