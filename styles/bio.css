@@ -140,7 +140,7 @@ button {
   text-transform: uppercase;
   color: #ffffff;
   background-color: #323232;
-  height: 4vh;
+  height: 2.5rem;
   border-radius: 0.25rem;
   border-style: none;
   font-family: "Nunito Sans", sans-serif;
@@ -254,23 +254,17 @@ button {
   align-content: center;
   color: #ffffff;
   position: relative;
-  height: 19.2vh;
   background-blend-mode: overlay;
   background-size: cover;
-  background-position-y: 40%;
 }
 @media (min-width: 768px) {
   .hero__wrapper {
     width: auto;
-    height: 43.2vh;
-    background-position-y: 82%;
     padding: 0 2.25rem;
   }
 }
 @media (min-width: 1280px) {
   .hero__wrapper {
-    height: 59.2vh;
-    background-position-y: 22%;
     padding: 0 7rem;
   }
 }
@@ -295,12 +289,12 @@ button {
 }
 @media (min-width: 768px) {
   .footer {
-    padding: 3rem 2.25rem 3rem 2.25rem;
+    padding: 1.5rem 2.25rem 3rem 2.25rem;
   }
 }
 @media (min-width: 1280px) {
   .footer {
-    padding: 2.5rem 7rem 2.5rem 7rem;
+    padding: 1.5rem 7rem 2.5rem 7rem;
   }
 }
 @media (min-width: 768px) {
@@ -390,12 +384,7 @@ button {
 .socials__wrapper {
   display: flex;
   list-style-type: none;
-  max-height: 3.6vh;
-}
-@media (min-width: 768px) {
-  .socials__wrapper {
-    max-height: 2.4vh;
-  }
+  max-height: 1.5rem;
 }
 .socials__icons {
   width: 1.5rem;
@@ -408,6 +397,22 @@ button {
 
 .hero__wrapper {
   background-image: url(../../assets/images/hero-bio.jpg), linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+}
+
+.hero__wrapper {
+  background-position-y: 40%;
+  height: 36vh;
+}
+@media (min-width: 768px) {
+  .hero__wrapper {
+    background-position-y: 82%;
+    height: 43.2vh;
+  }
+}
+@media (min-width: 1280px) {
+  .hero__wrapper {
+    background-position-y: 22%;
+  }
 }
 
 input,
@@ -580,7 +585,7 @@ textarea::placeholder {
   background-image: url(../assets/images/Mohan-muruge.jpg);
   border-radius: 50%;
   min-width: 2.25rem;
-  height: 3.6vh;
+  height: 2.25rem;
   background-size: cover;
   background-position-x: 22%;
   margin-top: 1.25rem;
@@ -588,7 +593,7 @@ textarea::placeholder {
 @media (min-width: 768px) {
   .form__avatar {
     min-width: 3rem;
-    height: 4.8vh;
+    height: 3rem;
     margin-top: 1.5rem;
     background-size: auto 3.5rem;
     background-position-x: 29%;
@@ -613,7 +618,7 @@ textarea::placeholder {
   }
 }
 .form__input-comment {
-  height: 9.6vh;
+  height: 14.6vh;
 }
 @media (min-width: 768px) {
   .form__button {
@@ -660,13 +665,13 @@ textarea::placeholder {
 .comment__avatar {
   border-radius: 50%;
   min-width: 2.25rem;
-  height: 3.6vh;
+  height: 2.25rem;
   background-color: #e1e1e1;
 }
 @media (min-width: 768px) {
   .comment__avatar {
     min-width: 3rem;
-    height: 4.8vh;
+    height: 3rem;
   }
 }
 .comment__contents {

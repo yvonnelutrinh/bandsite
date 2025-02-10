@@ -4,6 +4,21 @@
 @use "./partials/typography";
 
 @include hero-image(bio);
+.hero {
+  &__wrapper {
+    background-position-y: 40%;
+    height: 36vh;
+
+    @include tablet {
+      background-position-y: 82%;
+      height: 43.2vh;
+    }
+
+    @include desktop {
+      background-position-y: 22%;
+    }
+  }
+}
 
 input,
 textarea {
@@ -156,14 +171,14 @@ textarea {
     background-image: url(../assets/images/Mohan-muruge.jpg);
     border-radius: 50%;
     min-width: 2.25rem;
-    height: 3.6vh;
+    height: 2.25rem;
     background-size: cover;
     background-position-x: 22%;
     margin-top: 1.25rem;
 
     @include tablet {
       min-width: 3rem;
-      height: 4.8vh;
+      height: 3rem;
       margin-top: 1.5rem;
       background-size: auto 3.5rem;
       background-position-x: 29%;
@@ -191,7 +206,7 @@ textarea {
   }
 
   &__input-comment {
-    height: 9.6vh;
+    height: 14.6vh;
   }
 
   &__button {
@@ -236,12 +251,12 @@ textarea {
   &__avatar {
     border-radius: 50%;
     min-width: 2.25rem;
-    height: 3.6vh;
+    height: 2.25rem;
     background-color: map-get($colors, secondary-grey);
 
     @include tablet {
       min-width: 3rem;
-      height: 4.8vh;
+      height: 3rem;
     }
   }
 

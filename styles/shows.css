@@ -140,7 +140,7 @@ button {
   text-transform: uppercase;
   color: #ffffff;
   background-color: #323232;
-  height: 4vh;
+  height: 2.5rem;
   border-radius: 0.25rem;
   border-style: none;
   font-family: "Nunito Sans", sans-serif;
@@ -254,23 +254,17 @@ button {
   align-content: center;
   color: #ffffff;
   position: relative;
-  height: 19.2vh;
   background-blend-mode: overlay;
   background-size: cover;
-  background-position-y: 40%;
 }
 @media (min-width: 768px) {
   .hero__wrapper {
     width: auto;
-    height: 43.2vh;
-    background-position-y: 82%;
     padding: 0 2.25rem;
   }
 }
 @media (min-width: 1280px) {
   .hero__wrapper {
-    height: 59.2vh;
-    background-position-y: 22%;
     padding: 0 7rem;
   }
 }
@@ -295,12 +289,12 @@ button {
 }
 @media (min-width: 768px) {
   .footer {
-    padding: 3rem 2.25rem 3rem 2.25rem;
+    padding: 1.5rem 2.25rem 3rem 2.25rem;
   }
 }
 @media (min-width: 1280px) {
   .footer {
-    padding: 2.5rem 7rem 2.5rem 7rem;
+    padding: 1.5rem 7rem 2.5rem 7rem;
   }
 }
 @media (min-width: 768px) {
@@ -390,12 +384,7 @@ button {
 .socials__wrapper {
   display: flex;
   list-style-type: none;
-  max-height: 3.6vh;
-}
-@media (min-width: 768px) {
-  .socials__wrapper {
-    max-height: 2.4vh;
-  }
+  max-height: 1.5rem;
 }
 .socials__icons {
   width: 1.5rem;
@@ -411,19 +400,21 @@ button {
 }
 
 .hero__wrapper {
-  height: 55.4vh;
+  background-position-y: 40%;
+  height: 52.4vh;
 }
 @media (min-width: 768px) {
   .hero__wrapper {
-    height: 52.4vh;
+    background-position-y: 67%;
   }
 }
 @media (min-width: 1280px) {
   .hero__wrapper {
+    height: 43.2vh;
     display: flex;
     align-items: center;
     gap: 7rem;
-    height: 62.4vh;
+    background-position-y: 25%;
   }
 }
 .hero__title {
@@ -522,10 +513,5 @@ button {
 .show-content__button {
   width: 100%;
   margin-top: 0.25rem;
-  height: 7vh;
-}
-@media (min-width: 768px) {
-  .show-content__button {
-    height: 4vh;
-  }
+  height: 3rem;
 }/*# sourceMappingURL=shows.css.map */

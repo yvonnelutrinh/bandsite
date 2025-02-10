@@ -120,7 +120,7 @@ button {
   text-transform: uppercase;
   color: map-get(variables.$colors, primary-white);
   background-color: map-get(variables.$colors, primary-dark);
-  height: 4vh;
+  height: 2.5rem;
   border-radius: 0.25rem;
   border-style: none;
 
@@ -236,21 +236,15 @@ button {
     align-content: center;
     color: map-get(variables.$colors, primary-white);
     position: relative;
-    height: 19.2vh;
     background-blend-mode: overlay;
     background-size: cover;
-    background-position-y: 40%;
 
     @include tablet {
       width: auto;
-      height: 43.2vh;
-      background-position-y: 82%;
       padding: 0 2.25rem;
     }
 
     @include desktop {
-      height: 59.2vh;
-      background-position-y: 22%;
       padding: 0 7rem;
     }
   }
@@ -272,11 +266,11 @@ button {
   padding: 0 1rem 2rem 1rem;
 
   @include tablet {
-    padding: 3rem 2.25rem 3rem 2.25rem;
+    padding: 1.5rem 2.25rem 3rem 2.25rem;
   }
 
   @include desktop {
-    padding: 2.5rem 7rem 2.5rem 7rem;
+    padding: 1.5rem 7rem 2.5rem 7rem;
   }
 
   &__top {
@@ -366,11 +360,7 @@ button {
   &__wrapper {
     display: flex;
     list-style-type: none;
-    max-height: 3.6vh;
-
-    @include tablet{
-      max-height: 2.4vh;
-    }
+    max-height: 1.5rem;
   }
 
   &__icons {
