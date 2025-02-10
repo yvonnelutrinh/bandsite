@@ -7,17 +7,17 @@
 
 .hero {
   &__wrapper {
-    height: 24rem;
+    height: 55.4vh;
 
     @include tablet {
-      height: 29rem;
+      height: 52.4vh;
     }
 
     @include desktop {
       display: flex;
       align-items: center;
       gap: 7rem;
-      height: 39rem;
+      height: 62.4vh;
     }
   }
 
@@ -123,5 +123,10 @@
   &__button {
     width: 100%;
     margin-top: 0.25rem;
+    height: 7vh;
+
+    @include tablet {
+      height: 4vh;
+    }
   }
 }

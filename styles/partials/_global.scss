@@ -1,5 +1,5 @@
 @use "./variables";
-@use "./mixins";
+@use "./mixins" as *;
 @use "./typography";
 
 * {
@@ -12,12 +12,12 @@
 h1 {
   padding: 1.5rem 0 1rem 0;
 
-  @include mixins.font-style(h1-font-sizes, h1-line-heights, bold);
+  @include font-style(h1-font-sizes, h1-line-heights, bold);
 
-  @include mixins.tablet {
+  @include tablet {
     padding: 3rem 0 2.25rem 0;
 
-    @include mixins.font-style(
+    @include font-style(
       h1-font-sizes-tablet,
       h1-line-heights-tablet,
       bold
@@ -28,12 +28,12 @@ h1 {
 h2 {
   padding: 1.5rem 0 1rem 0;
 
-  @include mixins.font-style(h2-font-sizes, h2-line-heights, bold);
+  @include font-style(h2-font-sizes, h2-line-heights, bold);
 
-  @include mixins.tablet {
+  @include tablet {
     padding: 3rem 0 2.25rem 0;
 
-    @include mixins.font-style(
+    @include font-style(
       h2-font-sizes-tablet,
       h2-line-heights-tablet,
       bold
@@ -44,12 +44,12 @@ h2 {
 h3 {
   padding: 1.5rem 0 1rem 0;
 
-  @include mixins.font-style(h3-font-sizes, h3-line-heights, medium);
+  @include font-style(h3-font-sizes, h3-line-heights, medium);
 
-  @include mixins.tablet {
+  @include tablet {
     padding: 3rem 0 1.5rem 0;
 
-    @include mixins.font-style(
+    @include font-style(
       h3-font-sizes-tablet,
       h3-line-heights-tablet,
       medium
@@ -58,10 +58,10 @@ h3 {
 }
 
 body {
-  @include mixins.font-style(body-font-sizes, body-line-heights, normal);
+  @include font-style(body-font-sizes, body-line-heights, normal);
 
-  @include mixins.tablet {
-    @include mixins.font-style(
+  @include tablet {
+    @include font-style(
       body-font-sizes-tablet,
       body-line-heights-tablet,
       normal
@@ -72,20 +72,20 @@ body {
 main {
   padding: 0 1rem;
 
-  @include mixins.tablet {
+  @include tablet {
     padding: 0 2.25rem;
   }
 
-  @include mixins.desktop {
+  @include desktop {
     padding: 0 7rem;
   }
 }
 
 footer {
-  @include mixins.font-style(body-font-sizes, footer-line-heights, normal);
+  @include font-style(body-font-sizes, footer-line-heights, normal);
 
-  @include mixins.tablet {
-    @include mixins.font-style(
+  @include tablet {
+    @include font-style(
       footer-font-sizes-tablet,
       body-line-heights-tablet,
       normal
@@ -101,14 +101,14 @@ label,
   color: map-get(variables.$colors, primary-grey);
   padding-bottom: 0.25rem;
 
-  @include mixins.font-style(
+  @include font-style(
     labels-font-sizes,
     labels-buttons-line-heights,
     bold
   );
 
-  @include mixins.tablet {
-    @include mixins.font-style(
+  @include tablet {
+    @include font-style(
       labels-font-sizes-tablet,
       labels-buttons-line-heights-tablet,
       bold
@@ -120,18 +120,18 @@ button {
   text-transform: uppercase;
   color: map-get(variables.$colors, primary-white);
   background-color: map-get(variables.$colors, primary-dark);
-  height: 2.5rem;
+  height: 4vh;
   border-radius: 0.25rem;
   border-style: none;
 
-  @include mixins.font-style(
+  @include font-style(
     buttons-font-sizes,
     labels-buttons-line-heights,
     bold
   );
 
-  @include mixins.tablet {
-    @include mixins.font-style(
+  @include tablet {
+    @include font-style(
       buttons-font-sizes,
       labels-buttons-line-heights-tablet,
       bold
@@ -150,24 +150,24 @@ button {
   justify-content: space-between;
   padding-top: 1rem;
 
-  @include mixins.tablet {
+  @include tablet {
     flex-direction: row;
     padding-top: 0;
   }
 
-  @include mixins.desktop {
+  @include desktop {
     padding-left: 7rem;
   }
 
   &__wrapper {
     align-content: center;
 
-    @include mixins.tablet {
+    @include tablet {
       margin-right: 5rem;
       margin-left: 2.5rem;
     }
 
-    @include mixins.desktop {
+    @include desktop {
       margin-right: 5rem;
       margin-left: 0;
     }
@@ -175,18 +175,18 @@ button {
 
   &__logo {
     max-width: 7.5rem;
-    max-height: 1.25rem;
+    max-height: 2vh;
   }
 }
 
 .navbar {
   width: 100%;
 
-  @include mixins.tablet {
+  @include tablet {
     line-height: 1.5rem;
   }
 
-  @include mixins.desktop {
+  @include desktop {
     line-height: 3.25rem;
   }
 
@@ -195,7 +195,7 @@ button {
     justify-content: space-around;
     list-style-type: none;
 
-    @include mixins.tablet {
+    @include tablet {
       width: auto;
       justify-content: left;
     }
@@ -205,7 +205,7 @@ button {
     width: 50%;
     padding: 1rem 0;
 
-    @include mixins.tablet {
+    @include tablet {
       width: auto;
       margin-right: 2.5rem;
     }
@@ -224,7 +224,7 @@ button {
     font-weight: 700;
     border-bottom: map-get(variables.$colors, primary-white) solid .25rem;
 
-    @include mixins.tablet {
+    @include tablet {
       width: auto;
     }
   }
@@ -236,29 +236,29 @@ button {
     align-content: center;
     color: map-get(variables.$colors, primary-white);
     position: relative;
-    height: 12rem;
+    height: 19.2vh;
     background-blend-mode: overlay;
     background-size: cover;
     background-position-y: 40%;
 
-    @include mixins.tablet {
+    @include tablet {
       width: auto;
-      height: 27rem;
+      height: 43.2vh;
       background-position-y: 82%;
       padding: 0 2.25rem;
     }
 
-    @include mixins.desktop {
-      height: 37rem;
+    @include desktop {
+      height: 59.2vh;
       background-position-y: 22%;
       padding: 0 7rem;
     }
   }
 
   &__subtitle {
-    @include mixins.font-style(h3-font-sizes, h3-line-heights, medium);
+    @include font-style(h3-font-sizes, h3-line-heights, medium);
 
-    @include mixins.tablet {
+    @include tablet {
       font-size: 1.375rem;
       line-height: 2rem;
       font-weight: map-get(variables.$font-weights, medium);
@@ -271,29 +271,29 @@ button {
   color: map-get(variables.$colors, primary-white);
   padding: 0 1rem 2rem 1rem;
 
-  @include mixins.tablet {
-    padding: 2.5rem 2.25rem 2.5rem 2.25rem;
+  @include tablet {
+    padding: 3rem 2.25rem 3rem 2.25rem;
   }
 
-  @include mixins.desktop {
+  @include desktop {
     padding: 2.5rem 7rem 2.5rem 7rem;
   }
 
   &__top {
-    @include mixins.tablet {
+    @include tablet {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 0 1.5rem;
       align-items: center;
     }
 
-    @include mixins.desktop {
+    @include desktop {
       grid-template-columns: repeat(4, 1fr);
     }
   }
 
   &__title {
-    @include mixins.tablet {
+    @include tablet {
       width: max-content;
       padding: 0;
     }
@@ -301,12 +301,11 @@ button {
 
   &__logo {
     max-width: 7.5rem;
-    max-height: 1.25rem;
     margin-top: 2rem;
     margin-bottom: 1rem;
 
     &--mobile {
-      @include mixins.tablet {
+      @include tablet {
         display: none;
       }
     }
@@ -314,12 +313,12 @@ button {
     &--tablet {
       display: none;
 
-      @include mixins.tablet {
+      @include tablet {
         display: block;
         justify-self: end;
       }
 
-      @include mixins.desktop {
+      @include desktop {
         display: none;
       }
     }
@@ -327,7 +326,7 @@ button {
     &--desktop {
       display: none;
 
-      @include mixins.desktop {
+      @include desktop {
         display: block;
         justify-self: end;
       }
@@ -338,7 +337,7 @@ button {
 .contact {
   padding-bottom: 1rem;
 
-  @include mixins.tablet {
+  @include tablet {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 1.5rem;
@@ -346,14 +345,14 @@ button {
     padding-bottom: 2.5rem;
   }
 
-  @include mixins.desktop {
+  @include desktop {
     grid-template-columns: repeat(4, 1fr);
   }
 
   &__title {
     font-size: map-get(variables.$font-sizes, footer-font-sizes-tablet);
 
-    @include mixins.tablet {
+    @include tablet {
       padding: 1rem 0 1rem 0;
       font-weight: map-get(variables.$font-weights, bold);
     }
@@ -367,11 +366,20 @@ button {
   &__wrapper {
     display: flex;
     list-style-type: none;
-    max-height: 1.5rem;
+    max-height: 3.6vh;
+
+    @include tablet{
+      max-height: 2.4vh;
+    }
   }
 
   &__icons {
     width: 1.5rem;
     margin-right: 1.5rem;
+  }
+
+  &__logo {
+    width: 100%;
+    height: 100%;
   }
 }
