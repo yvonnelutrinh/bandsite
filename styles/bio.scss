@@ -4,10 +4,25 @@
 @use "./partials/typography";
 
 @include hero-image(bio);
+.hero {
+  &__wrapper {
+    background-position-y: 40%;
+    height: 36vh;
+
+    @include tablet {
+      background-position-y: 82%;
+      height: 43.2vh;
+    }
+
+    @include desktop {
+      background-position-y: 22%;
+    }
+  }
+}
 
 input,
 textarea {
-  min-height: 2.25rem;
+  min-height: 3.6vh;
   width: 100%;
   border: solid 0.0625rem map-get($colors, secondary-grey);
   padding: 0.75rem;
@@ -20,7 +35,7 @@ textarea {
   }
 
   @include tablet {
-    min-height: 3rem;
+    min-height: 4.8vh;
     padding: 1rem;
     @include font-style(
       body-font-sizes-tablet,
@@ -43,12 +58,12 @@ textarea {
     width: 100%;
 
     @include tablet {
-      height: 20rem;
+      height: 32vh;
       object-fit: cover;
     }
 
     @include desktop {
-      height: 28rem;
+      height: 44.8vh;
     }
   }
 
@@ -191,7 +206,7 @@ textarea {
   }
 
   &__input-comment {
-    height: 6rem;
+    height: 14.6vh;
   }
 
   &__button {

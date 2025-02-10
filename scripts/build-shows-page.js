@@ -1,3 +1,7 @@
+import BandSiteApi from "./band-site-api.js";
+
+const bandSiteApi = new BandSiteApi("70d9517d-ef1a-4a63-8389-b1f5063cd46d");
+
 function createShowContainer() {
   // create elements
 
@@ -80,7 +84,14 @@ function createShowEl(date, venue, location) {
   showLocationHeader.textContent = "Location";
   showButton.textContent = "Buy Tickets";
 
-  showDate.textContent = date;
+  showDate.textContent = new Date(date)
+    .toLocaleDateString("en-US", {
+      weekday: "short",
+      year: "numeric",
+      month: "short",
+      day: "2-digit",
+    })
+    .replaceAll(",", "");
   showVenue.textContent = venue;
   showLocation.textContent = location;
 
@@ -104,45 +115,14 @@ function createShowEl(date, venue, location) {
 
 // array containing all shows as objects
 
-const allShows = [
-  {
-    date: "Mon Sept 09 2024",
-    venue: "Ronald Lane",
-    location: "San Francisco, CA",
-  },
-  {
-    date: "Tue Sept 17 2024",
-    venue: "Pier 3 East",
-    location: "San Francisco, CA",
-  },
-  {
-    date: "Sat Oct 12 2024",
-    venue: "View Lounge",
-    location: "San Francisco, CA",
-  },
-  {
-    date: "Sat Nov 16 2024",
-    venue: "Hyatt Agency",
-    location: "San Francisco, CA",
-  },
-  {
-    date: "Fri Nov 29 2024",
-    venue: "Moscow Center",
-    location: "San Francisco, CA",
-  },
-  {
-    date: "Wed Dec 18 2024",
-    venue: "Press Club",
-    location: "San Francisco, CA",
-  },
-];
+const allShows = await bandSiteApi.getShows();
 
 // select the shows element
 const showWrapper = document.querySelector(".shows");
 
 // for each to render all the shows
 allShows.forEach((show) => {
-  const showEl = createShowEl(show.date, show.venue, show.location);
+  const showEl = createShowEl(show.date, show.place, show.location);
   showWrapper.append(showEl);
 });
 

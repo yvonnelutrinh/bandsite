@@ -1,4 +1,7 @@
+import BandSiteApi from "./band-site-api.js";
+
 const commentsWrapper = document.querySelector(".comments-wrapper");
+const bandSiteApi = new BandSiteApi("70d9517d-ef1a-4a63-8389-b1f5063cd46d");
 
 // function that creates the comment element and all its children
 function createCommentEl(name, timestamp, comment) {
@@ -21,7 +24,11 @@ function createCommentEl(name, timestamp, comment) {
 
   //set text content
   commentName.textContent = name;
-  commentDate.textContent = timestamp;
+  commentDate.textContent = new Date(timestamp).toLocaleDateString("en-US", {
+    month: "2-digit", // en-US shows as MM/DD/YYYY
+    day: "2-digit", // have to enforce 2 digit for consistency
+    year: "numeric",
+  });
   commentText.textContent = comment;
 
   // structure DOM
@@ -33,32 +40,7 @@ function createCommentEl(name, timestamp, comment) {
 }
 
 // array of comments, in reverse-chronological
-const allComments = [
-  {
-    name: "Victor Pinto",
-    timestamp: "11/02/2023",
-    comment:
-      "This is art. This is inexplicable magic expressed in the purest " +
-      "way, everything that makes up this majestic work deserves reverence. " +
-      "Let us appreciate this for what it is and what it contains.",
-  },
-  {
-    name: "Christina Cabrera",
-    timestamp: "10/28/2023",
-    comment:
-      "I feel blessed to have seen them in person. What a show! They " +
-      "were just perfection. If there was one day of my life I could " +
-      "relive, this would be it. What an incredible day.",
-  },
-  {
-    name: "Isaac Tadesse",
-    timestamp: "10/20/2023",
-    comment:
-      "I can't stop listening. Every time I hear one of their songs " +
-      "the vocals it gives me goosebumps. Shivers straight down my spine. " +
-      "What a beautiful expression of creativity. Can't get enough.",
-  },
-];
+const initialComments = await bandSiteApi.getComments();
 
 // for each that adds the array objects to the comments wrapper
 function renderComments(commentArray) {
@@ -77,31 +59,18 @@ function renderComments(commentArray) {
     commentsWrapper.append(commentEl);
   });
 }
-renderComments(allComments); // initally renders comments
+renderComments(initialComments); // initally renders comments
 
 // function that links new comments to a new comment element and rerenders array
-function commentSubmission(event) {
+async function commentSubmission(event) {
   event.preventDefault(); //prevent default page load behaviour
 
   const newName = event.target.addName.value.trim();
   const newComment = event.target.addComment.value.trim();
 
   if (newName !== "" && newComment !== "") {
-    const commentTimestamp = new Date().toLocaleDateString("en-US", {
-      month: "2-digit", // en-US shows as MM/DD/YYYY
-      day: "2-digit", // have to enforce 2 digit for consistency
-      year: "numeric",
-    });
-
-    const newCommentObj = {
-      name: newName,
-      timestamp: commentTimestamp,
-      comment: newComment,
-    };
-
-    allComments.unshift(newCommentObj); //add new comment to top
-
-    renderComments(allComments);
+    await bandSiteApi.postComment(newName, newComment);
+    renderComments(await bandSiteApi.getComments());
   }
 
   event.target.reset(); // clear form inputs

@@ -195,7 +195,7 @@ button {
 }
 .header__logo {
   max-width: 7.5rem;
-  max-height: 1.25rem;
+  max-height: 2vh;
 }
 
 .navbar {
@@ -254,23 +254,17 @@ button {
   align-content: center;
   color: #ffffff;
   position: relative;
-  height: 12rem;
   background-blend-mode: overlay;
   background-size: cover;
-  background-position-y: 40%;
 }
 @media (min-width: 768px) {
   .hero__wrapper {
     width: auto;
-    height: 27rem;
-    background-position-y: 82%;
     padding: 0 2.25rem;
   }
 }
 @media (min-width: 1280px) {
   .hero__wrapper {
-    height: 37rem;
-    background-position-y: 22%;
     padding: 0 7rem;
   }
 }
@@ -295,12 +289,12 @@ button {
 }
 @media (min-width: 768px) {
   .footer {
-    padding: 2.5rem 2.25rem 2.5rem 2.25rem;
+    padding: 1.5rem 2.25rem 3rem 2.25rem;
   }
 }
 @media (min-width: 1280px) {
   .footer {
-    padding: 2.5rem 7rem 2.5rem 7rem;
+    padding: 1.5rem 7rem 2.5rem 7rem;
   }
 }
 @media (min-width: 768px) {
@@ -325,7 +319,6 @@ button {
 }
 .footer__logo {
   max-width: 7.5rem;
-  max-height: 1.25rem;
   margin-top: 2rem;
   margin-bottom: 1rem;
 }
@@ -397,25 +390,31 @@ button {
   width: 1.5rem;
   margin-right: 1.5rem;
 }
+.socials__logo {
+  width: 100%;
+  height: 100%;
+}
 
 .hero__wrapper {
   background-image: url(../../assets/images/hero-shows.jpg), linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
 }
 
 .hero__wrapper {
-  height: 24rem;
+  background-position-y: 40%;
+  height: 52.4vh;
 }
 @media (min-width: 768px) {
   .hero__wrapper {
-    height: 29rem;
+    background-position-y: 67%;
   }
 }
 @media (min-width: 1280px) {
   .hero__wrapper {
+    height: 43.2vh;
     display: flex;
     align-items: center;
     gap: 7rem;
-    height: 39rem;
+    background-position-y: 25%;
   }
 }
 .hero__title {
@@ -514,4 +513,5 @@ button {
 .show-content__button {
   width: 100%;
   margin-top: 0.25rem;
+  height: 3rem;
 }/*# sourceMappingURL=shows.css.map */
